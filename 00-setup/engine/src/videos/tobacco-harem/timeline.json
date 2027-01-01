@@ -1,0 +1,789 @@
+{
+ "fps": 30,
+ "duration": 120.8,
+ "ev": {
+  "shah": {
+   "kind": "type",
+   "t": 0.35,
+   "text": "ناصرالدین‌شاه قاجار",
+   "cps": 22,
+   "ding": false
+  },
+  "anis0": {
+   "kind": "type",
+   "t": 3.0,
+   "text": "همسر شاه",
+   "cps": 22,
+   "ding": false
+  },
+  "why": {
+   "kind": "type",
+   "t": 12.0,
+   "text": "چرا نترسید؟",
+   "cps": 14,
+   "ding": false
+  },
+  "y90": {
+   "kind": "roll",
+   "t": 16.75,
+   "t2": 18.1,
+   "from": 0,
+   "to": 14,
+   "a": 1892,
+   "b": 1890
+  },
+  "deal": {
+   "kind": "type",
+   "t": 19.3,
+   "text": "قرارداد تنباکو",
+   "cps": 20,
+   "ding": false
+  },
+  "buy": {
+   "kind": "type",
+   "t": 22.7,
+   "text": "خرید",
+   "cps": 18,
+   "ding": false
+  },
+  "sell": {
+   "kind": "type",
+   "t": 23.5,
+   "text": "فروش",
+   "cps": 18,
+   "ding": false
+  },
+  "exp": {
+   "kind": "type",
+   "t": 24.1,
+   "text": "صادرات",
+   "cps": 18,
+   "ding": false
+  },
+  "fifty": {
+   "kind": "roll",
+   "t": 25.0,
+   "t2": 25.8,
+   "from": 0,
+   "to": 14,
+   "a": 0,
+   "b": 50
+  },
+  "fiftyL": {
+   "kind": "type",
+   "t": 25.9,
+   "text": "سال انحصار",
+   "cps": 18,
+   "ding": false
+  },
+  "tal": {
+   "kind": "type",
+   "t": 29.0,
+   "text": "تالبوت انگلیسی",
+   "cps": 18,
+   "ding": true
+  },
+  "shareQ": {
+   "kind": "type",
+   "t": 30.6,
+   "text": "سهم شاه چه بود؟",
+   "cps": 22,
+   "ding": false
+  },
+  "k15": {
+   "kind": "roll",
+   "t": 32.0,
+   "t2": 32.9,
+   "from": 0,
+   "to": 14,
+   "a": 0,
+   "b": 15000
+  },
+  "k15L": {
+   "kind": "type",
+   "t": 32.95,
+   "text": "پوند در سال",
+   "cps": 24,
+   "ding": false
+  },
+  "q4": {
+   "kind": "type",
+   "t": 33.6,
+   "text": "+ یک‌چهارم سود",
+   "cps": 22,
+   "ding": false
+  },
+  "home": {
+   "kind": "type",
+   "t": 36.7,
+   "text": "خانه",
+   "cps": 18,
+   "ding": false
+  },
+  "cafe": {
+   "kind": "type",
+   "t": 37.5,
+   "text": "قهوه‌خانه",
+   "cps": 18,
+   "ding": false
+  },
+  "baz": {
+   "kind": "type",
+   "t": 38.3,
+   "text": "بازار",
+   "cps": 18,
+   "ding": false
+  },
+  "farm": {
+   "kind": "type",
+   "t": 39.7,
+   "text": "کشاورز ایرانی",
+   "cps": 20,
+   "ding": false
+  },
+  "comp": {
+   "kind": "type",
+   "t": 42.4,
+   "text": "فقط به شرکت خارجی",
+   "cps": 30,
+   "ding": false
+  },
+  "shz": {
+   "kind": "type",
+   "t": 44.3,
+   "text": "شیراز",
+   "cps": 16,
+   "ding": false
+  },
+  "tbz": {
+   "kind": "type",
+   "t": 46.1,
+   "text": "تبریز",
+   "cps": 16,
+   "ding": false
+  },
+  "no": {
+   "kind": "type",
+   "t": 49.6,
+   "text": "شاه کوتاه نیامد",
+   "cps": 20,
+   "ding": false
+  },
+  "y91": {
+   "kind": "roll",
+   "t": 52.0,
+   "t2": 53.6,
+   "from": 0,
+   "to": 14,
+   "a": 1880,
+   "b": 1891
+  },
+  "dec": {
+   "kind": "type",
+   "t": 51.5,
+   "text": "دسامبر",
+   "cps": 16,
+   "ding": false
+  },
+  "hokm": {
+   "kind": "type",
+   "t": 54.3,
+   "text": "سند تحریم تنباکو",
+   "cps": 20,
+   "ding": false
+  },
+  "mir": {
+   "kind": "type",
+   "t": 56.6,
+   "text": "میرزای شیرازی",
+   "cps": 18,
+   "ding": false
+  },
+  "sam": {
+   "kind": "type",
+   "t": 58.3,
+   "text": "سامرا",
+   "cps": 16,
+   "ding": false
+  },
+  "q1": {
+   "kind": "type",
+   "t": 60.8,
+   "text": "امروز مصرف تنباکو",
+   "cps": 14,
+   "ding": false
+  },
+  "q2": {
+   "kind": "type",
+   "t": 62.9,
+   "text": "در حکم جنگ با",
+   "cps": 13,
+   "ding": false
+  },
+  "q3": {
+   "kind": "type",
+   "t": 64.2,
+   "text": "امام زمان است",
+   "cps": 16,
+   "ding": false
+  },
+  "wall": {
+   "kind": "type",
+   "t": 69.3,
+   "text": "تحریم به کاخ رسید",
+   "cps": 18,
+   "ding": false
+  },
+  "har": {
+   "kind": "type",
+   "t": 72.6,
+   "text": "حرمسرای شاه",
+   "cps": 18,
+   "ding": false
+  },
+  "anis": {
+   "kind": "type",
+   "t": 74.5,
+   "text": "انیس‌الدوله",
+   "cps": 14,
+   "ding": true
+  },
+  "shep": {
+   "kind": "type",
+   "t": 75.4,
+   "text": "دختر یک چوپان",
+   "cps": 18,
+   "ding": false
+  },
+  "fav": {
+   "kind": "type",
+   "t": 76.8,
+   "text": "محبوب‌ترین همسر شاه",
+   "cps": 20,
+   "ding": false
+  },
+  "rev": {
+   "kind": "type",
+   "t": 79.2,
+   "text": "به روایت مشهور",
+   "cps": 18,
+   "ding": false
+  },
+  "who": {
+   "kind": "type",
+   "t": 83.3,
+   "text": "چه کسی گفته حرام است؟",
+   "cps": 18,
+   "ding": false
+  },
+  "a1": {
+   "kind": "type",
+   "t": 86.0,
+   "text": "همان کسی که",
+   "cps": 14,
+   "ding": false
+  },
+  "a2": {
+   "kind": "type",
+   "t": 86.7,
+   "text": "مرا به تو",
+   "cps": 14,
+   "ding": false
+  },
+  "a3": {
+   "kind": "type",
+   "t": 87.3,
+   "text": "حلال کرد!",
+   "cps": 16,
+   "ding": false
+  },
+  "teh": {
+   "kind": "type",
+   "t": 95.6,
+   "text": "تهران",
+   "cps": 16,
+   "ding": false
+  },
+  "dead": {
+   "kind": "type",
+   "t": 98.5,
+   "text": "چند نفر کشته شدند",
+   "cps": 18,
+   "ding": false
+  },
+  "y92": {
+   "kind": "roll",
+   "t": 101.5,
+   "t2": 103.4,
+   "from": 0,
+   "to": 14,
+   "a": 1885,
+   "b": 1892
+  },
+  "jan": {
+   "kind": "type",
+   "t": 101.0,
+   "text": "ژانویه",
+   "cps": 16,
+   "ding": false
+  },
+  "k500": {
+   "kind": "roll",
+   "t": 108.2,
+   "t2": 109.2,
+   "from": 0,
+   "to": 14,
+   "a": 0,
+   "b": 500000
+  },
+  "k500L": {
+   "kind": "type",
+   "t": 109.3,
+   "text": "پوند غرامت",
+   "cps": 20,
+   "ding": false
+  },
+  "cmd": {
+   "kind": "type",
+   "t": 112.6,
+   "text": "فرمانروای یک کشور",
+   "cps": 40,
+   "ding": false
+  },
+  "end": {
+   "kind": "type",
+   "t": 116.6,
+   "text": "حتی یک قلیان!",
+   "cps": 16,
+   "ding": false
+  }
+ },
+ "sfx": [
+  {
+   "t": 0,
+   "name": "projector",
+   "gain": -29,
+   "loop": true
+  },
+  {
+   "t": 0.02,
+   "name": "paper",
+   "gain": -15
+  },
+  {
+   "t": 2.72,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 6.95,
+   "name": "whip",
+   "gain": -15
+  },
+  {
+   "t": 7.4,
+   "name": "boom",
+   "gain": -13
+  },
+  {
+   "t": 7.4,
+   "name": "burst",
+   "gain": -10
+  },
+  {
+   "t": 7.5,
+   "name": "pin",
+   "gain": -10
+  },
+  {
+   "t": 7.62,
+   "name": "pin",
+   "gain": -13
+  },
+  {
+   "t": 7.78,
+   "name": "pin",
+   "gain": -15
+  },
+  {
+   "t": 8.25,
+   "name": "whip",
+   "gain": -16
+  },
+  {
+   "t": 10.9,
+   "name": "pen",
+   "gain": -16
+  },
+  {
+   "t": 13.4,
+   "name": "flash",
+   "gain": -18
+  },
+  {
+   "t": 13.75,
+   "name": "whip",
+   "gain": -16
+  },
+  {
+   "t": 18.1,
+   "name": "stamp",
+   "gain": -14
+  },
+  {
+   "t": 18.75,
+   "name": "whip",
+   "gain": -16
+  },
+  {
+   "t": 18.95,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 20.1,
+   "name": "stamp",
+   "gain": -10
+  },
+  {
+   "t": 20.7,
+   "name": "whip",
+   "gain": -15
+  },
+  {
+   "t": 21.8,
+   "name": "beep",
+   "gain": -25
+  },
+  {
+   "t": 24.1,
+   "name": "whip",
+   "gain": -20
+  },
+  {
+   "t": 24.6,
+   "name": "whip",
+   "gain": -15
+  },
+  {
+   "t": 28.45,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 30.0,
+   "name": "whip",
+   "gain": -16
+  },
+  {
+   "t": 33.6,
+   "name": "pen",
+   "gain": -16
+  },
+  {
+   "t": 34.75,
+   "name": "whip",
+   "gain": -16
+  },
+  {
+   "t": 35.9,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 36.6,
+   "name": "paper",
+   "gain": -15
+  },
+  {
+   "t": 38.2,
+   "name": "paper",
+   "gain": -15
+  },
+  {
+   "t": 39.15,
+   "name": "whip",
+   "gain": -16
+  },
+  {
+   "t": 39.35,
+   "name": "paper",
+   "gain": -15
+  },
+  {
+   "t": 42.0,
+   "name": "string",
+   "gain": -16
+  },
+  {
+   "t": 43.75,
+   "name": "whip",
+   "gain": -15
+  },
+  {
+   "t": 44.3,
+   "name": "burst",
+   "gain": -18
+  },
+  {
+   "t": 46.1,
+   "name": "burst",
+   "gain": -18
+  },
+  {
+   "t": 48.2,
+   "name": "stamp",
+   "gain": -10
+  },
+  {
+   "t": 49.0,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 50.6,
+   "name": "whip",
+   "gain": -15
+  },
+  {
+   "t": 53.6,
+   "name": "stamp",
+   "gain": -14
+  },
+  {
+   "t": 54.2,
+   "name": "paper",
+   "gain": -13
+  },
+  {
+   "t": 56.5,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 59.1,
+   "name": "whip",
+   "gain": -16
+  },
+  {
+   "t": 59.35,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 63.4,
+   "name": "pen",
+   "gain": -15
+  },
+  {
+   "t": 65.1,
+   "name": "whip",
+   "gain": -15
+  },
+  {
+   "t": 65.5,
+   "name": "paper",
+   "gain": -15
+  },
+  {
+   "t": 67.0,
+   "name": "stamp",
+   "gain": -9
+  },
+  {
+   "t": 67.45,
+   "name": "whip",
+   "gain": -18
+  },
+  {
+   "t": 67.9,
+   "name": "pin",
+   "gain": -16
+  },
+  {
+   "t": 68.2,
+   "name": "pin",
+   "gain": -16
+  },
+  {
+   "t": 68.5,
+   "name": "pin",
+   "gain": -16
+  },
+  {
+   "t": 69.2,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 69.6,
+   "name": "paper",
+   "gain": -15
+  },
+  {
+   "t": 72.0,
+   "name": "whip",
+   "gain": -15
+  },
+  {
+   "t": 72.4,
+   "name": "paper",
+   "gain": -15
+  },
+  {
+   "t": 74.35,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 76.8,
+   "name": "pen",
+   "gain": -16
+  },
+  {
+   "t": 78.8,
+   "name": "whip",
+   "gain": -16
+  },
+  {
+   "t": 79.05,
+   "name": "paper",
+   "gain": -15
+  },
+  {
+   "t": 81.0,
+   "name": "burst",
+   "gain": -13
+  },
+  {
+   "t": 81.0,
+   "name": "pin",
+   "gain": -12
+  },
+  {
+   "t": 84.65,
+   "name": "whip",
+   "gain": -15
+  },
+  {
+   "t": 84.95,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 87.3,
+   "name": "boom",
+   "gain": -14
+  },
+  {
+   "t": 88.0,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 91.6,
+   "name": "flash",
+   "gain": -18
+  },
+  {
+   "t": 91.9,
+   "name": "whip",
+   "gain": -15
+  },
+  {
+   "t": 92.1,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 97.1,
+   "name": "boom",
+   "gain": -9
+  },
+  {
+   "t": 97.45,
+   "name": "burst",
+   "gain": -13
+  },
+  {
+   "t": 97.75,
+   "name": "burst",
+   "gain": -15
+  },
+  {
+   "t": 100.1,
+   "name": "whip",
+   "gain": -16
+  },
+  {
+   "t": 103.4,
+   "name": "stamp",
+   "gain": -14
+  },
+  {
+   "t": 105.3,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 105.5,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 106.2,
+   "name": "stamp",
+   "gain": -7
+  },
+  {
+   "t": 106.2,
+   "name": "boom",
+   "gain": -18
+  },
+  {
+   "t": 107.0,
+   "name": "whip",
+   "gain": -16
+  },
+  {
+   "t": 109.2,
+   "name": "stamp",
+   "gain": -13
+  },
+  {
+   "t": 110.95,
+   "name": "whip",
+   "gain": -15
+  },
+  {
+   "t": 111.2,
+   "name": "paper",
+   "gain": -15
+  },
+  {
+   "t": 114.0,
+   "name": "whip",
+   "gain": -16
+  },
+  {
+   "t": 114.3,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 117.5,
+   "name": "pen",
+   "gain": -13
+  },
+  {
+   "t": 118.0,
+   "name": "pen",
+   "gain": -13
+  },
+  {
+   "t": 118.6,
+   "name": "stamp",
+   "gain": -11
+  }
+ ]
+}

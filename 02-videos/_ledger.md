@@ -7,3 +7,5 @@ _example-ww2 | 3 | 4 shrink-aside sequence | ship shrinks aside, barrier lands |
 _example-ww2 | 4 | 6 map + icons | Germany red / Poland blue glow, 4 arrows, tanks, bombers, bursts | arc glide (z .55, roll -2°) | 1938 Europe lon 1-39 | push 1.5→1.62 | icons
 _example-ww2 | 5 | 8 board on map | leader prints pinned on map, strings to Warsaw, stamp | pull back z .85 | 1938 map + France green | slow push | portraits
 Topics already made: WW2 start (Poland 1939, sample only)
+tobacco-harem | all | date rolls, prints, map, paper quote | drawn water pipe falls and shatters; X over the pipe at the end | prints drop, stamps | desk seed 11, 1880 Persia map | one desk, portrait glides | Shah mono, Anis colour
+Topics already made: Tobacco boycott and the Shah's harem (1891)

@@ -1,3 +1,4 @@
 # STATUS: tobacco-harem
-Stage 4 (script) delivered; waiting for approval. Length: 2 min. Next: Stage 5 (shot and asset list).
-Persian 9:16 proposed, not yet explicitly confirmed.
+Stage 7: final render. Persian, 9:16, 120.8 s, 30 fps. Voice: owner's recording (not in this public repo).
+Files: `00-setup/engine/src/videos/tobacco-harem/`, `sources.md`, `publish/` (thumbnails), `vo/words.json` (word times).
+Rebuild: prep.py -> make_timeline.py -> mix.py -> render_long.sh. Needs the voice file and the film frames again.
