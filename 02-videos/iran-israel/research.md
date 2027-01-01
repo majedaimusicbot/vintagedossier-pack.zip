@@ -16,3 +16,8 @@ Limits: Iranica and Times of Israel were not reachable directly; those points co
 - 13-24 Jun 2025: Iran 1,060-1,190 dead. 2026 war from 28 Feb; Khamenei killed; ceasefire 8 Apr; memorandum 17 Jun; collapse 8 Jul; fighting in Dec. HRANA to 27 Mar 2026: 1,527 civilians incl. 228 children
 - (K) 1948 refugee figure, Oslo and Rabin's murder, Israel in south Lebanon to 2000, Iranian Jews' emigration and meeting with Khomeini, Iranians in Palestinian camps, scale of Israeli deaths in 2025, Netanyahu 2015 quote, "haram" position, Gaza toll, Iran's denial of role on 7 Oct, Iran's denial of arms purchases
 - RECHECK the current state of the war (part 13, last line) just before rendering and publishing.
+
+## Second check (1 Jan 2027)
+- ~700,000 refugees 1948 (UN wording 700,000; Conciliation Commission 711,000). Israel left south Lebanon 24 May 2000. Argentina's Cassation Court, 11 Apr 2024, blamed Iran and Hezbollah; Iran denies; embassy toll is 29 in most reports, 22 in Reuters. Iranians trained in Palestinian camps in the 1970s: agreed by several sources.
+- Khomeini met Jewish leaders in May 1979, days after Elghanian's execution (JTA). June 2025: HRANA 1,190 killed in Iran, 28 in Israel by 24 June. Netanyahu, 14 Jul 2015: "historic mistake".
+- War status: April 2026 ceasefire, June memorandum, resumed July; no peace by 31 Dec 2026 (Critical Threats update).
