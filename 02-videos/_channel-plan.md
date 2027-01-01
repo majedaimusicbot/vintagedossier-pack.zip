@@ -1,5 +1,5 @@
 # Channel plan (@DidBanX) - resume here in a new chat
-Made: tobacco-harem. In progress: `reza-shah/STATUS.md`.
+Made: tobacco-harem (16:9). Next: a Reza Shah story; viewer is choosing the topic (none of the covered ones below).
 
 ## Viewer's decisions
 - True historical stories, about 2 minutes each, with a strong hook at the start.
@@ -21,3 +21,9 @@ Made: tobacco-harem. In progress: `reza-shah/STATUS.md`.
 8. تاجی که اجازه نداشت از ایران خارج شود (Farah's crown, 1967)
 9. نیمه‌شب با فرمان شاه آمد؛ خودش دستگیر شد! (Mosaddegh, 1953)
 10. دریاداری که سحرگاه غافلگیر شد (Bayandor, 1941)
+
+## Already on the channel: check BEFORE proposing any topic
+Channel titles seen via vidIQ (50 most popular Shorts + 7 long videos; the list may be incomplete).
+Reza Shah: lost body and tomb; exile ship off Bombay; Esmat in exile; Teymourtash; Foroughi; Bazargan's student grant; railway paid by sugar and tea tax; oil file thrown in the stove; "Persia" renamed Iran; the surname Pahlavi; how the crown reached him; Qamar's arrest; the bridge engineer.
+Other Iran: Taj al-Saltaneh; Malijak; Amir Kabir's death notice; Naser al-Din Shah's carriage; "one sentence by the Shah's wife silenced him" (possibly the tobacco story); Nader Shah in India; Sattar Khan; Baskerville; Ahmad Shah; Fawzia; Soraya; Farah; Ashraf; Ali Reza Pahlavi; Mohammad Reza Shah's last years; Sardari; Tehran Conference.
+World: Hitler; Saddam; Gaddafi; Escobar; Che; Cuba 1962; Wojtek; Petrov; WW3; AI.
