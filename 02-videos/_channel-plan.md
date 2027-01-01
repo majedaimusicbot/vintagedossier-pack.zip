@@ -1,0 +1,23 @@
+# Channel plan (@DidBanX) - resume here in a new chat
+Current stage: 1 (topics shown, waiting for the viewer to pick a number).
+
+## Viewer's decisions
+- True historical stories, about 2 minutes each, with a strong hook at the start.
+- Claude finds freely licensed photos and footage itself and uses plenty of them.
+- The viewer records the voiceover and sends it.
+- Delivery: video; thumbnail showing the person plus curiosity text; title, description and tags, each in its own code block.
+
+## Claude's proposals (not yet confirmed by the viewer)
+- Persian narration, vertical 9:16. The pack defaults to 16:9, Latin fonts and an English aligner, so these need adapting.
+
+## Proposed topics (facts not yet researched; verify in Stage 2)
+1. زنان حرمسرا به شاه «نه» گفتند؛ چرا قلیان‌ها را شکستند؟ (1891) - recommended
+2. دستور رسید حفاری را متوقف کنید؛ بعد زمین لرزید! (Masjed Soleyman oil, 1908)
+3. آمریکایی‌ای که آمد ایران را نجات دهد؛ چرا بیرونش کردند؟ (Morgan Shuster, 1911)
+4. شاهی که پسر خودش را کور کرد (Nader Shah)
+5. شاه از سفر برگشت؛ دروازهٔ شهر خودش بسته بود! (Lotf Ali Khan Zand)
+6. شاهی که از حرمسرای خودش عکس می‌گرفت (Naser al-Din Shah)
+7. قاتل شاه در بازجویی چه گفت؟ (Mirza Reza Kermani, 1896)
+8. تاجی که اجازه نداشت از ایران خارج شود (Farah's crown, 1967)
+9. نیمه‌شب با فرمان شاه آمد؛ خودش دستگیر شد! (Mosaddegh, 1953)
+10. دریاداری که سحرگاه غافلگیر شد (Bayandor, 1941)
