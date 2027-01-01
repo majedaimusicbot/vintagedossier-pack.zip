@@ -42,7 +42,7 @@ const PT = ["West Bank", "Gaza"];
 const Item1: React.FC<{ it: Item }> = ({ it }) => <P dir="iranisrael" src={it.src} clip={it.clip} n={it.n} a={it.a} w={it.w} t0={it.t} keys={[{ t: 0, x: it.x, y: it.y, r: it.r }]} from={it.from} zoom={0.07}>
   {it.cap ? <div style={{ position: "absolute", left: "50%", bottom: 6, width: 0 }}><L text={it.cap} t={it.t + 0.35} x={0} y={0} size={it.cap.length * 27 > it.w ? Math.max(34, (it.w * 1.0) / it.cap.length * 1.75) : 48} /></div> : null}</P>;
 
-const MapBeat: React.FC<{ m: any }> = ({ m }) => {
+export const MapBeat: React.FC<{ m: any }> = ({ m }) => {
   const { s } = useSec(); const M = MAPS[m.base]; const pr = M.proj; const e = { ...clamp, easing: Easing.inOut(Easing.cubic) };
   let v = m.views[0]; for (let i = 1; i < m.views.length; i++) { const w = m.views[i]; if (s >= w.t) { const u = interpolate(s, [w.t, w.t + 1.5], [0, 1], e); const p = m.views[i - 1]; v = { lon: p.lon + (w.lon - p.lon) * u, lat: p.lat + (w.lat - p.lat) * u, z: p.z * Math.pow(w.z / p.z, u) }; } }
   const px = (lon: number, lat: number): [number, number] => [(lon - pr.lon0) * pr.c * pr.k, (pr.latTop - lat) * pr.k]; const c = px(v.lon, v.lat); const at = (q: [number, number]): [number, number] => { const p = px(q[0], q[1]); return [1100 + (p[0] - c[0]) * v.z, 660 + (p[1] - c[1]) * v.z]; };
