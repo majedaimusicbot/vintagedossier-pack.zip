@@ -1,5 +1,5 @@
 # Channel plan (@DidBanX) - resume here in a new chat
-Made: tobacco-harem (16:9). Next: a Reza Shah story; viewer is choosing the topic (none of the covered ones below).
+Made: tobacco-harem (16:9). In progress: `khazal/STATUS.md`.
 
 ## Viewer's decisions
 - True historical stories, about 2 minutes each, with a strong hook at the start.

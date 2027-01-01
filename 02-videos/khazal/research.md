@@ -1,0 +1,5 @@
+# Research: Sheikh Khazal of Mohammerah
+Timeline: 1908 oil found | 1909 Percy Cox negotiates the Abadan refinery site with Khazal | 1912 refinery running | 1924 revolt, Reza Khan marches to Khuzestan, Khazal submits | night of 18 Apr 1925 (29 Farvardin 1304) arrested on his own yacht with his son Abdul Hamid | 12 Dec 1925 Reza Khan becomes Shah | night of 24-25 May 1936 dies in Tehran under police watch.
+Disputed: arrest date (some say 1 Ordibehesht 1304; one page says January 1925); who led the boarding (Zahedi, Col. Mostafa Shokat or Davidkhanian); cause of death (officially heart failure, widely doubted; murder not established in the sources seen).
+Recheck before build: 1924 submission telegram and dates, titles and honours, size of the boarding party.
+Sources: qdl.qa "The Shaikh who lost his Shaikhdom" | qdl.qa vdc_100046245704 (British relations with Khazal) | en.wikipedia.org Sheikh_Khazal_rebellion, Abdullah_bin_Khaz'al, Mkrtich_Khan_Davidkhanian | arabnews.com/node/1998856 | fa.wikipedia.org شیخ خزعل | wikifeqh | donya-e-eqtesad.com 724580
