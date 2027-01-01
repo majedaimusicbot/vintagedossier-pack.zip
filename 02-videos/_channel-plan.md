@@ -1,5 +1,5 @@
 # Channel plan (@DidBanX) - resume here in a new chat
-Current stage: 1 (topics shown, waiting for the viewer to pick a number).
+Topic 1 chosen: see `tobacco-harem/STATUS.md`.
 
 ## Viewer's decisions
 - True historical stories, about 2 minutes each, with a strong hook at the start.
