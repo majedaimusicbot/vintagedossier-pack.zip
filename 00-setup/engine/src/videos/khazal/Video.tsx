@@ -24,7 +24,7 @@ const wm = (p: number[]) => [M.x + p[0] * M.s, M.y + p[1] * M.s]; const wMoh = w
 
 const C = (t: number, x: number, y: number, z = 1, r = 0): K => ({ t, x, y, z, r });
 const CAM: K[] = [
-  C(0, 0, 0, 0.95), C(3.9, 20, 10, 1.08), C(4.6, 2300, 0, 1), C(8.3, 2310, 0, 1.05), C(8.95, 0, 20, 1.0), C(11.3, 0, 30, 1.13), C(11.95, 2310, 0, 1.02), C(15.4, 2400, 0, 1.12),
+  C(0, 0, 0, 0.95), C(3.9, 20, 10, 1.08), C(4.6, 2300, 0, 1), C(8.3, 2310, 0, 1.05), C(8.95, 0, 20, 1.0), C(11.3, 0, 30, 1.13), C(11.95, 2310, 0, 1.02), C(15.4, 2310, 0, 1.08),
   C(16.0, 4860, 0, 0.98), C(20.7, 4870, 0, 1.03), C(21.35, 7300, 0, 1), C(22.9, 7300, 0, 1.03), C(23.7, wMoh[0] + 60, wMoh[1] - 20, 1.1), C(25.9, wMoh[0] + 60, wMoh[1] - 20, 1.2),
   C(26.55, 0, 2400, 0.96, 0.4), C(28.8, 0, 2400, 1.0, 0.4), C(29.45, 2700, 2400, 1), C(31.4, 2700, 2400, 1.03), C(32.1, 3350, 2400, 1, -0.4), C(34.0, 3350, 2400, 1.03, -0.4),
   C(34.7, 0, 4400, 0.96), C(38.45, 0, 4400, 1.01), C(39.1, 3000, 4400, 1), C(41.8, 3000, 4400, 1.06), C(42.5, 5700, 4400, 0.98, 0.4), C(45.25, 5700, 4400, 1.05, 0.4),
@@ -44,7 +44,7 @@ const Hook: React.FC = () => <>
 const Question: React.FC = () => <>
   <P src="steamer.jpg" a={A.steamer} w={980} keys={still(4400, 0, -2)} t0={15.85} zoom={0.1}><L text="کشتی بخار انگلیسی، ۱۸۹۱" t={16.6} x={530} y={590} size={46} cps={40} /></P>
   <Lb e={E.q1} x={5360} y={-210} size={100} bare font={BIG} /><Lb e={E.q2} x={5360} y={0} size={160} red font={BIG} /><Lb e={E.q3} x={5360} y={220} size={110} bare font={BIG} /></>;
-const Name: React.FC = () => <><P src="khazal_uniform.jpg" a={A.khazal_uniform} w={UW} keys={still(7750, 0, 1.5)} t0={21.15} from={[420, 0, 9]} /><Lb e={E.name} x={6800} y={-20} size={220} bare font={BIG} /><Rule x={6800} y={150} w={560} t={22.4} /></>;
+const Name: React.FC = () => <><P src="khazal_full.jpg" a={A.khazal_full} w={UW} keys={still(7750, 0, 1.5)} t0={21.15} from={[420, 0, 9]} /><Lb e={E.name} x={6800} y={-20} size={220} bare font={BIG} /><Rule x={6800} y={150} w={560} t={22.4} /></>;
 
 const MapSheet: React.FC = () => { const { s } = useSec(); const d = MAP.shapes["Persia"]; const p = s < 40 ? 1 : s < 70 ? 2 : 3;
   return <MapBase map={MAP} x={M.x} y={M.y} s={M.s} land={(n) => n === "Persia" ? "rgba(232,214,168,.8)" : "rgba(214,196,150,.42)"} svg={<>
@@ -61,11 +61,11 @@ const MapSheet: React.FC = () => { const { s } = useSec(); const d = MAP.shapes[
 
 const Wealth: React.FC = () => <>
   <P src="palace_1909.jpg" a={A.palace_1909} w={980} keys={still(-440, 2380, -2)} t0={26.3}><Lb e={E.rich} x={530} y={20} size={90} red /><L text="کاخ خزعل، محمره، ۱۹۰۹" t={26.9} x={530} y={700} size={50} cps={40} /></P>
-  <P src="army.jpg" a={A.army} w={800} keys={still(520, 2440, 2)} t0={27.25} from={[460, 0, 12]}><Lb e={E.men} x={430} y={690} size={84} /></P></>;
+  <P src="ahwaz_men.jpg" a={A.ahwaz_men} w={680} keys={still(540, 2410, 2)} t0={27.25} from={[460, 0, 12]}><L text="اهواز، ۱۸۹۱" t={27.9} x={170} y={45} size={44} /><Lb e={E.men} x={365} y={760} size={90} /></P></>;
 const Oil: React.FC = () => <>
   <P src="drilling.jpg" a={A.drilling} w={A.drilling > 1 ? 860 : 640} keys={still(2250, 2400, -2)} t0={29.3}><Win a={0} b={35}><L text="چاه نفت، مسجدسلیمان" t={30.9} x={A.drilling > 1 ? 470 : 345} y={30} size={48} cps={40} /></Win></P>
   <RollFa from={E.y08.a} to={E.y08.b} t={E.y08.t} t2={E.y08.t2} x={3130} y={2230} size={300} /><Lb e={E.oil} x={3130} y={2560} size={240} red font={BIG} />
-  <P src="cox.jpg" a={A.cox} w={600} keys={still(3900, 2400, 2)} t0={31.8} from={[460, 0, 12]}><L text="پرسی کاکس، نمایندهٔ انگلیس" t={32.0} x={330} y={30} size={46} cps={40} /><Lb e={E.need} x={330} y={700} size={80} red /></P></>;
+  <P src="cox.jpg" a={A.cox} w={560} keys={still(3880, 2400, 2)} t0={31.8} from={[460, 0, 12]}><L text="پرسی کاکس، نمایندهٔ انگلیس" t={32.0} x={302} y={30} size={42} cps={40} /><Lb e={E.need} x={302} y={760} size={80} red /></P></>;
 
 /** drawn stand-in for a document, marked as a reconstruction on screen */
 const Doc: React.FC<{ x: number; y: number; t0: number; title: string; sub: string; r?: number; children?: React.ReactNode }> = ({ x, y, t0, title, sub, r = 1.5, children }) => <Paper x={x} y={y} w={740} h={880} t0={t0} r={r}>
@@ -74,10 +74,10 @@ const Doc: React.FC<{ x: number; y: number; t0: number; title: string; sub: stri
   <div style={{ position: "absolute", left: 40, bottom: 20, direction: "rtl", fontFamily: FA, fontWeight: 700, fontSize: 28, color: T.color.ink, opacity: 0.75 }}>بازسازی گرافیکی</div>{children}</Paper>;
 
 const Refinery: React.FC = () => <>
-  <P src="oiler.jpg" a={A.oiler} w={800} keys={still(-500, 4400, -2)} t0={34.5} zoom={0.1}><Lb e={E.ref} x={430} y={30} size={84} red /><L text="بارگیری نفت در آبادان، نقاشی دونالد مکسول" t={35.9} x={430} y={800} size={38} cps={50} /></P>
+  <P src="oiler.jpg" a={A.oiler} w={690} keys={still(-460, 4400, -2)} t0={34.5} zoom={0.1}><Lb e={E.ref} x={372} y={60} size={84} red /><L text="بارگیری نفت در آبادان، طراحی دونالد مکسول" t={35.9} x={372} y={830} size={38} cps={50} /></P>
   <Doc x={520} y={4400} t0={36.8} title="قرارداد زمین آبادان" sub="۱۹۰۹"><StampFa text="امضا شد" t={38.2} x={370} y={560} size={130} /></Doc></>;
 const Honours: React.FC = () => <>
-  <P src="khazal_uniform.jpg" a={A.khazal_uniform} w={UW} keys={still(2540, 4400, -2)} t0={38.8} zoom={0.02}><Svg><PenPath d={wobblyEllipse(UW * 0.5, UW * 0.9, 230, 170, 3)} t={39.7} dur={0.6} width={9} /></Svg><Lb e={E.med} x={370} y={60} size={90} red /></P>
+  <P src="khazal_uniform.jpg" a={A.khazal_uniform} w={UW} keys={still(2540, 4400, -2)} t0={38.8} zoom={0.02}><Svg><PenPath d={wobblyEllipse(UW * 0.57 + 27, UW * 0.53 + 27, 150, 135, 3)} t={39.7} dur={0.6} width={9} /></Svg><Lb e={E.med} x={370} y={800} size={90} red /></P>
   <Doc x={3480} y={4400} t0={40.6} title="قول پشتیبانی" sub="از طرف انگلیس" /></>;
 const Safe: React.FC = () => <>
   <P src="mohammerah.jpg" a={A.mohammerah} w={1120} keys={still(5480, 4330, -1.5)} t0={42.2} zoom={0.1}><L text="محمره، ۱۸۹۱" t={42.8} x={200} y={40} size={48} /></P>
@@ -91,9 +91,9 @@ const Order: React.FC = () => <>
 const Reza: React.FC = () => <>
   <P src="reza_pm.jpg" a={A.reza_pm} w={Math.min(760, 860 * A.reza_pm)} keys={still(4750, 6400, 1.5)} t0={53.2} from={[0, -240, 6]}><Lb e={E.reza} x={Math.min(760, 860 * A.reza_pm) / 2 + 20} y={760} size={150} red font={BIG} /></P>
   <RollFa from={E.y24.a} to={E.y24.b} t={E.y24.t} t2={E.y24.t2} x={6200} y={6380} size={480} /><Rule x={6200} y={6650} w={620} t={55.4} /></>;
-const Revolt: React.FC = () => <P src="army.jpg" a={A.army} w={980} keys={still(8300, 6400, -1)} t0={56.3}><L text="نیروهای خزعل" t={56.6} x={520} y={40} size={62} /><StampFa text="شورش" t={57.5} x={520} y={500} size={230} light /></P>;
+const Revolt: React.FC = () => <><P src="khazal_uniform.jpg" a={A.khazal_uniform} w={UW} keys={still(7880, 6400, -2)} t0={56.3}>{null}</P><P src="reza_pm.jpg" a={A.reza_pm} w={UW} keys={still(8740, 6400, 2)} t0={56.75} from={[460, 0, 12]}>{null}</P><StampFa text="شورش" t={57.5} x={8300} y={6500} size={270} light /></>;
 const Waiting: React.FC = () => <P src="mohammerah.jpg" a={A.mohammerah} w={1400} keys={still(10800, 6400, 1)} t0={61.4} zoom={0.14}><Lb e={E.wait} x={740} y={60} size={100} /><StampFa text="نرسید!" t={65.5} x={740} y={480} size={250} light /></P>;
-const Meeting: React.FC = () => { const w = Math.min(1200, 850 * A.khazal); return <P src="khazal.jpg" a={A.khazal} w={w} keys={still(0, 8400, -1)} t0={66.2}><L text="دیدار خزعل و رضاخان، اهواز" t={66.4} x={w / 2 + 20} y={20} size={54} cps={40} /><Win a={0} b={71.25}><Lb e={E.sorry} x={w / 2 - 240} y={w / A.khazal - 20} size={100} /><StampFa text="بخشیده شد" t={69.45} x={w / 2 + 260} y={w / A.khazal - 60} size={130} light /></Win><Lb e={E.over} x={w / 2} y={w / A.khazal - 20} size={130} red font={BIG} /></P>; };
+const Meeting: React.FC = () => { const w = Math.min(1200, 850 * A.khazal); return <P src="khazal.jpg" a={A.khazal} w={w} keys={still(0, 8400, -1)} t0={66.2}><L text="دیدار خزعل و رضاخان، اهواز" t={66.4} x={w / 2 + 20} y={20} size={54} cps={40} /><Win a={0} b={71.25}><Win a={0} b={69.42}><Lb e={E.sorry} x={w / 2} y={w / A.khazal - 20} size={110} /></Win><StampFa text="بخشیده شد" t={69.45} x={w / 2} y={w / A.khazal - 60} size={130} light /></Win><Lb e={E.over} x={w / 2} y={w / A.khazal - 20} size={130} red font={BIG} /></P>; };
 const Spring: React.FC<{ x: number; y: number; e: Ev; r: { a: number; b: number; t: number; t2: number } }> = ({ x, y, e, r }) => <><Lb e={e} x={x} y={y - 290} size={170} bare font={BIG} /><RollFa from={r.a} to={r.b} t={r.t} t2={r.t2} x={x} y={y + 20} size={480} /><Rule x={x} y={y + 300} w={620} t={r.t2 - 0.4} /></>;
 const Zahedi: React.FC = () => <><P src="zahedi.jpg" a={A.zahedi} w={600} keys={still(5330, 8400, 2)} t0={75.7} from={[420, 0, 9]}><L text="عکس: ۱۹۵۴" t={76.1} x={130} y={780} size={36} /></P>
   <Lb e={E.zah} x={4480} y={8310} size={150} bare font={BIG} /><Lb e={E.zah2} x={4480} y={8490} size={72} red /></>;
@@ -110,14 +110,14 @@ const Death: React.FC = () => <>
   <P src="khazal_uniform.jpg" a={A.khazal_uniform} w={640} keys={still(8330, 10400, 2)} t0={104.3} dim={0.15} over={<svg width={640} height={800} style={{ position: "absolute", left: 0, top: 0 }}><path d="M-20,150 L190,-60" stroke="#0b0908" strokeWidth={62} /></svg>}>{null}</P>
   <Paper x={7360} y={10400} w={820} h={880} t0={104.45} r={-1.5}><Lb e={E.off} x={410} y={130} size={74} /><Lb e={E.heart} x={410} y={290} size={150} red font={BIG} />
     <Svg><path d="M110,430 H710" stroke={T.color.red} strokeWidth={6} /></Svg><Lb e={E.doubt} x={410} y={525} size={72} red /><StampFa text="قتل؟" t={109.9} x={270} y={715} size={150} light /><L text="ثابت نشده" t={110.2} x={610} y={735} size={56} /></Paper></>;
-const Promise_: React.FC = () => <><P src="khazal_uniform.jpg" a={A.khazal_uniform} w={640} keys={still(11010, 10400, 2)} t0={111.1} dim={0.1}>{null}</P>
+const Promise_: React.FC = () => <><P src="khazal_full.jpg" a={A.khazal_full} w={640} keys={still(11010, 10400, 2)} t0={111.1} dim={0.1}>{null}</P>
   <Doc x={10060} y={10400} t0={112.0} title="قول پشتیبانی" sub="از طرف انگلیس" r={-2}><Lb e={E.emp} x={370} y={560} size={80} red /><Svg><PenPath d="M90,120 C280,380 460,600 660,800" t={115.0} dur={0.22} width={22} /><PenPath d="M660,110 C480,350 270,590 90,790" t={115.25} dur={0.22} width={22} /></Svg></Doc></>;
 
 export const Khazal: React.FC = () => { const { s } = useSec(); const end = interpolate(s, [121.8, 122.4], [0, 1], clamp);
   return <AbsoluteFill style={{ background: T.color.desk }}>
     <Gate shakes={[10.0, 30.5, 38.2, 57.5, 65.5, 84.9, 88.1, 109.9, 116.8]}><Cam keys={CAM}>
       <Win a={-1} b={4.7}><Boat /><Lb e={E.party} x={-520} y={-380} size={130} bare font={BIG} /></Win><Win a={8.2} b={12}><Boat storm={9.4} off={10.95} /></Win>
-      <Win a={78.1} b={82.4}><Boat /><Lb e={E.guest} x={-430} y={-390} size={110} /></Win><Win a={84.1} b={87.4}><Boat storm={84.75} off={86.4} /></Win>
+      <Win a={78.1} b={82.4}><Boat /><Lb e={E.guest} x={-260} y={-330} size={90} /></Win><Win a={84.1} b={87.4}><Boat storm={84.75} off={86.4} /></Win>
       <Win a={115.3} b={123}><Boat storm={116.4} off={118.1} guests={false} /><Lb e={E.end} x={0} y={-360} size={190} red font={BIG} /></Win>
       <Win a={3.9} b={16}><Hook /></Win><Win a={15.4} b={21.4}><Question /></Win><Win a={20.7} b={23.8}><Name /></Win>
       <Win a={22.8} b={26.6}><MapSheet /></Win><Win a={57.9} b={61.7}><MapSheet /></Win><Win a={88.4} b={90.7}><MapSheet /></Win>

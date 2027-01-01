@@ -1,5 +1,5 @@
 # Channel plan (@DidBanX) - resume here in a new chat
-Made: tobacco-harem (16:9). In progress: `khazal/STATUS.md`.
+Made: tobacco-harem, khazal (16:9).
 
 ## Viewer's decisions
 - True historical stories, about 2 minutes each, with a strong hook at the start.

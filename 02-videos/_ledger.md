@@ -9,3 +9,5 @@ _example-ww2 | 5 | 8 board on map | leader prints pinned on map, strings to Wars
 Topics already made: WW2 start (Poland 1939, sample only)
 tobacco-harem | all | date rolls, prints, map, paper quote | drawn water pipe falls and shatters; X over the pipe at the end | prints drop, stamps | desk seed 11, 1880 Persia map | one desk, portrait glides | Shah mono, Anis colour
 Topics already made: Tobacco boycott and the Shah's harem (1891)
+khazal | all | returning night yacht, portraits, map, paper | drawn yacht stormed, lanterns go out; promise crossed out; window bars over the portrait | prints drop, stamps | desk, 1880 Persia map | one desk, camera returns to the boat 3 times | mono
+Topics already made: Sheikh Khazal (1925)
