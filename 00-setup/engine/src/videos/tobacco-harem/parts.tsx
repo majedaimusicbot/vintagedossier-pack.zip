@@ -41,14 +41,14 @@ export const Film: React.FC = () => {
 export const Win: React.FC<{ a: number; b: number; children: React.ReactNode }> = ({ a, b, children }) => { const { s } = useSec(); return s >= a && s <= b ? <>{children}</> : null; };
 
 /** archival print; media = still image or a film clip (frames at 15 fps) */
-export const P: React.FC<{ src?: string; clip?: string; n?: number; a: number; w: number; keys: K[]; t0: number; from?: [number, number, number]; zoom?: number; dim?: number; children?: React.ReactNode; over?: React.ReactNode }> = ({ src, clip, n = 1, a, w, keys, t0, from = [0, -140, 8], zoom = 0.06, dim = 0, children, over }) => {
+export const P: React.FC<{ dir?: string; src?: string; clip?: string; n?: number; a: number; w: number; keys: K[]; t0: number; from?: [number, number, number]; zoom?: number; dim?: number; children?: React.ReactNode; over?: React.ReactNode }> = ({ dir = "tobacco-harem", src, clip, n = 1, a, w, keys, t0, from = [0, -140, 8], zoom = 0.06, dim = 0, children, over }) => {
   const { f, s, fr, fps } = useSec(); if (f < fr(t0)) return null;
   const p = spring({ frame: f - fr(t0), fps, config: T.motion.printIn }); const b = w * 0.04, h = w / a, lift = 1 - p;
   const idx = Math.min(n, 1 + Math.floor((s - t0) * 15)); const z = 1 + zoom * Math.min(1, (s - t0) / 8);
   return <div style={{ position: "absolute", left: kf(keys, s, "x") + lift * from[0] - w / 2 - b, top: kf(keys, s, "y") + lift * from[1] - h / 2 - b, width: w + 2 * b, height: h + 2.3 * b, transform: `rotate(${kf(keys, s, "r") + lift * from[2]}deg) scale(${kf(keys, s, "s", 1) * (1 + 0.28 * lift)})`, opacity: Math.min(1, p * 2.5), background: T.color.paperEdge, boxShadow: `0 ${18 + 50 * lift}px ${40 + 60 * lift}px rgba(0,0,0,.6), 0 3px 8px rgba(0,0,0,.5)` }}>
     <Img src={staticFile("paper.jpg")} style={{ position: "absolute", inset: 0, width: "100%", height: "100%", opacity: 0.55, mixBlendMode: "multiply" }} />
     <div style={{ position: "absolute", left: b, top: b, width: w, height: h, overflow: "hidden" }}>
-      <Img src={staticFile(clip ? `tobacco-harem/f/${clip}/${String(idx).padStart(4, "0")}.jpg` : `tobacco-harem/${src}`)} style={{ width: w, height: h, objectFit: "cover", transform: `scale(${z})`, filter: "contrast(1.06)" }} />
+      <Img src={staticFile(clip ? `${dir}/f/${clip}/${String(idx).padStart(4, "0")}.jpg` : `${dir}/${src}`)} style={{ width: w, height: h, objectFit: "cover", transform: `scale(${z})`, filter: "contrast(1.06)" }} />
       <div style={{ position: "absolute", inset: 0, boxShadow: "inset 0 0 50px rgba(60,40,20,.5)", background: `rgba(10,7,4,${dim})` }} />{over}
     </div>
     <Pin x={w / 2 + b} y={b * 0.5} />{children}

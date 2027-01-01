@@ -1,0 +1,748 @@
+{
+ "fps": 30,
+ "duration": 122.4,
+ "ev": {
+  "party": {
+   "kind": "type",
+   "t": 2.5,
+   "text": "یک مهمانی",
+   "cps": 16
+  },
+  "own": {
+   "kind": "type",
+   "t": 4.6,
+   "text": "صاحب قایق",
+   "cps": 18
+  },
+  "pow": {
+   "kind": "type",
+   "t": 6.3,
+   "text": "از قدرتمندترین مردان ایران",
+   "cps": 24
+  },
+  "never": {
+   "kind": "type",
+   "t": 13.0,
+   "text": "دیگر برنگشت",
+   "cps": 14
+  },
+  "q1": {
+   "kind": "type",
+   "t": 17.1,
+   "text": "انگلیس پشتش بود",
+   "cps": 18
+  },
+  "q2": {
+   "kind": "type",
+   "t": 18.8,
+   "text": "در یک شب",
+   "cps": 16
+  },
+  "q3": {
+   "kind": "type",
+   "t": 19.7,
+   "text": "همه چیز را باخت؟",
+   "cps": 20
+  },
+  "name": {
+   "kind": "type",
+   "t": 21.9,
+   "text": "شیخ خزعل",
+   "cps": 14
+  },
+  "moh": {
+   "kind": "type",
+   "t": 23.8,
+   "text": "محمره",
+   "cps": 14
+  },
+  "kho": {
+   "kind": "type",
+   "t": 25.0,
+   "text": "خرمشهر امروز",
+   "cps": 20
+  },
+  "rich": {
+   "kind": "type",
+   "t": 26.5,
+   "text": "ثروت",
+   "cps": 14
+  },
+  "men": {
+   "kind": "type",
+   "t": 27.5,
+   "text": "مردان مسلح",
+   "cps": 18
+  },
+  "y08": {
+   "kind": "roll",
+   "t": 29.5,
+   "t2": 30.5,
+   "from": 0,
+   "to": 14,
+   "a": 1895,
+   "b": 1908
+  },
+  "oil": {
+   "kind": "type",
+   "t": 30.55,
+   "text": "نفت!",
+   "cps": 12
+  },
+  "need": {
+   "kind": "type",
+   "t": 32.9,
+   "text": "به او نیاز دارند",
+   "cps": 22
+  },
+  "ref": {
+   "kind": "type",
+   "t": 35.5,
+   "text": "پالایشگاه آبادان",
+   "cps": 20
+  },
+  "med": {
+   "kind": "type",
+   "t": 39.1,
+   "text": "لقب و نشان",
+   "cps": 18
+  },
+  "prom": {
+   "kind": "type",
+   "t": 40.8,
+   "text": "قول پشتیبانی",
+   "cps": 18
+  },
+  "safe": {
+   "kind": "type",
+   "t": 43.4,
+   "text": "فکر می‌کرد در امان است",
+   "cps": 22
+  },
+  "teh": {
+   "kind": "type",
+   "t": 46.0,
+   "text": "تهران",
+   "cps": 14
+  },
+  "man": {
+   "kind": "type",
+   "t": 47.4,
+   "text": "مردی به قدرت رسیده",
+   "cps": 22
+  },
+  "army": {
+   "kind": "type",
+   "t": 50.7,
+   "text": "یک ارتش",
+   "cps": 14
+  },
+  "cmd": {
+   "kind": "type",
+   "t": 52.0,
+   "text": "یک فرمانده",
+   "cps": 16
+  },
+  "reza": {
+   "kind": "type",
+   "t": 53.5,
+   "text": "رضاخان",
+   "cps": 14
+  },
+  "y24": {
+   "kind": "roll",
+   "t": 54.5,
+   "t2": 55.8,
+   "from": 0,
+   "to": 14,
+   "a": 1912,
+   "b": 1924
+  },
+  "mteh": {
+   "kind": "type",
+   "t": 58.6,
+   "text": "تهران",
+   "cps": 14
+  },
+  "mkh": {
+   "kind": "type",
+   "t": 60.3,
+   "text": "خوزستان",
+   "cps": 18
+  },
+  "wait": {
+   "kind": "type",
+   "t": 61.9,
+   "text": "منتظر کمک انگلیس",
+   "cps": 20
+  },
+  "sorry": {
+   "kind": "type",
+   "t": 66.8,
+   "text": "عذرخواهی",
+   "cps": 16
+  },
+  "over": {
+   "kind": "type",
+   "t": 71.3,
+   "text": "ماجرا تمام شد؟",
+   "cps": 18
+  },
+  "spring": {
+   "kind": "type",
+   "t": 73.7,
+   "text": "بهار",
+   "cps": 12
+  },
+  "y25": {
+   "kind": "roll",
+   "t": 74.0,
+   "t2": 75.3,
+   "from": 0,
+   "to": 14,
+   "a": 1915,
+   "b": 1925
+  },
+  "zah": {
+   "kind": "type",
+   "t": 76.0,
+   "text": "سرتیپ زاهدی",
+   "cps": 18
+  },
+  "zah2": {
+   "kind": "type",
+   "t": 77.1,
+   "text": "فرمانده نظامی رضاخان",
+   "cps": 26
+  },
+  "guest": {
+   "kind": "type",
+   "t": 79.5,
+   "text": "زاهدی، مهمان خزعل",
+   "cps": 20
+  },
+  "son": {
+   "kind": "type",
+   "t": 87.5,
+   "text": "همراه پسرش",
+   "cps": 20
+  },
+  "mteh2": {
+   "kind": "type",
+   "t": 89.3,
+   "text": "تهران",
+   "cps": 14
+  },
+  "m8": {
+   "kind": "type",
+   "t": 90.6,
+   "text": "هشت ماه بعد",
+   "cps": 18
+  },
+  "king": {
+   "kind": "type",
+   "t": 93.0,
+   "text": "شاه ایران",
+   "cps": 16
+  },
+  "pol": {
+   "kind": "type",
+   "t": 97.5,
+   "text": "زیر نظر پلیس",
+   "cps": 18
+  },
+  "n11": {
+   "kind": "roll",
+   "t": 99.6,
+   "t2": 100.6,
+   "from": 0,
+   "to": 14,
+   "a": 0,
+   "b": 11
+  },
+  "yrs": {
+   "kind": "type",
+   "t": 100.6,
+   "text": "سال",
+   "cps": 12
+  },
+  "spring2": {
+   "kind": "type",
+   "t": 101.8,
+   "text": "بهار",
+   "cps": 12
+  },
+  "y36": {
+   "kind": "roll",
+   "t": 102.5,
+   "t2": 103.8,
+   "from": 0,
+   "to": 14,
+   "a": 1925,
+   "b": 1936
+  },
+  "off": {
+   "kind": "type",
+   "t": 104.6,
+   "text": "علت رسمی مرگ",
+   "cps": 22
+  },
+  "heart": {
+   "kind": "type",
+   "t": 105.3,
+   "text": "ایست قلبی",
+   "cps": 16
+  },
+  "doubt": {
+   "kind": "type",
+   "t": 107.0,
+   "text": "خیلی‌ها باور نکردند",
+   "cps": 22
+  },
+  "emp": {
+   "kind": "type",
+   "t": 113.1,
+   "text": "قول یک امپراتوری",
+   "cps": 18
+  },
+  "end": {
+   "kind": "type",
+   "t": 118.4,
+   "text": "هیچ‌کس نیامد",
+   "cps": 9
+  }
+ },
+ "sfx": [
+  {
+   "t": 0,
+   "name": "projector",
+   "gain": -29,
+   "loop": true
+  },
+  {
+   "t": 0.02,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 4.1,
+   "name": "whip",
+   "gain": -16
+  },
+  {
+   "t": 4.35,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 8.5,
+   "name": "whip",
+   "gain": -15
+  },
+  {
+   "t": 9.95,
+   "name": "boom",
+   "gain": -13
+  },
+  {
+   "t": 10.1,
+   "name": "burst",
+   "gain": -17
+  },
+  {
+   "t": 10.95,
+   "name": "beep",
+   "gain": -26
+  },
+  {
+   "t": 11.45,
+   "name": "whip",
+   "gain": -16
+  },
+  {
+   "t": 14.7,
+   "name": "boom",
+   "gain": -16
+  },
+  {
+   "t": 15.6,
+   "name": "whip",
+   "gain": -16
+  },
+  {
+   "t": 15.9,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 20.9,
+   "name": "whip",
+   "gain": -16
+  },
+  {
+   "t": 21.2,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 23.0,
+   "name": "whip",
+   "gain": -16
+  },
+  {
+   "t": 26.1,
+   "name": "whip",
+   "gain": -16
+  },
+  {
+   "t": 26.3,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 27.3,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 29.0,
+   "name": "whip",
+   "gain": -16
+  },
+  {
+   "t": 29.3,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 30.5,
+   "name": "stamp",
+   "gain": -13
+  },
+  {
+   "t": 31.8,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 34.2,
+   "name": "whip",
+   "gain": -16
+  },
+  {
+   "t": 34.5,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 36.8,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 38.2,
+   "name": "stamp",
+   "gain": -9
+  },
+  {
+   "t": 38.6,
+   "name": "whip",
+   "gain": -16
+  },
+  {
+   "t": 38.8,
+   "name": "paper",
+   "gain": -15
+  },
+  {
+   "t": 39.7,
+   "name": "pen",
+   "gain": -15
+  },
+  {
+   "t": 40.6,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 42.0,
+   "name": "whip",
+   "gain": -16
+  },
+  {
+   "t": 42.2,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 45.4,
+   "name": "whip",
+   "gain": -16
+  },
+  {
+   "t": 45.7,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 46.8,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 49.0,
+   "name": "whip",
+   "gain": -16
+  },
+  {
+   "t": 49.2,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 53.0,
+   "name": "whip",
+   "gain": -16
+  },
+  {
+   "t": 53.2,
+   "name": "paper",
+   "gain": -13
+  },
+  {
+   "t": 54.1,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 55.8,
+   "name": "stamp",
+   "gain": -14
+  },
+  {
+   "t": 56.1,
+   "name": "whip",
+   "gain": -16
+  },
+  {
+   "t": 56.3,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 57.5,
+   "name": "stamp",
+   "gain": -8
+  },
+  {
+   "t": 58.2,
+   "name": "whip",
+   "gain": -16
+  },
+  {
+   "t": 59.2,
+   "name": "string",
+   "gain": -15
+  },
+  {
+   "t": 61.1,
+   "name": "whip",
+   "gain": -16
+  },
+  {
+   "t": 61.4,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 65.5,
+   "name": "stamp",
+   "gain": -8
+  },
+  {
+   "t": 65.9,
+   "name": "whip",
+   "gain": -16
+  },
+  {
+   "t": 66.2,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 69.45,
+   "name": "stamp",
+   "gain": -10
+  },
+  {
+   "t": 72.5,
+   "name": "whip",
+   "gain": -16
+  },
+  {
+   "t": 75.3,
+   "name": "stamp",
+   "gain": -14
+  },
+  {
+   "t": 75.5,
+   "name": "whip",
+   "gain": -16
+  },
+  {
+   "t": 75.7,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 78.3,
+   "name": "whip",
+   "gain": -16
+  },
+  {
+   "t": 81.9,
+   "name": "whip",
+   "gain": -16
+  },
+  {
+   "t": 82.1,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 82.85,
+   "name": "stamp",
+   "gain": -9
+  },
+  {
+   "t": 84.4,
+   "name": "whip",
+   "gain": -15
+  },
+  {
+   "t": 84.8,
+   "name": "boom",
+   "gain": -11
+  },
+  {
+   "t": 85.1,
+   "name": "burst",
+   "gain": -16
+  },
+  {
+   "t": 86.5,
+   "name": "burst",
+   "gain": -16
+  },
+  {
+   "t": 86.9,
+   "name": "whip",
+   "gain": -15
+  },
+  {
+   "t": 87.1,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 88.1,
+   "name": "stamp",
+   "gain": -7
+  },
+  {
+   "t": 88.75,
+   "name": "whip",
+   "gain": -16
+  },
+  {
+   "t": 89.0,
+   "name": "string",
+   "gain": -15
+  },
+  {
+   "t": 90.2,
+   "name": "whip",
+   "gain": -16
+  },
+  {
+   "t": 90.4,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 92.2,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 94.6,
+   "name": "whip",
+   "gain": -16
+  },
+  {
+   "t": 94.9,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 97.5,
+   "name": "boom",
+   "gain": -15
+  },
+  {
+   "t": 101.3,
+   "name": "whip",
+   "gain": -16
+  },
+  {
+   "t": 103.8,
+   "name": "stamp",
+   "gain": -14
+  },
+  {
+   "t": 104.1,
+   "name": "whip",
+   "gain": -16
+  },
+  {
+   "t": 104.3,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 109.9,
+   "name": "stamp",
+   "gain": -7
+  },
+  {
+   "t": 110.8,
+   "name": "whip",
+   "gain": -16
+  },
+  {
+   "t": 111.1,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 115.1,
+   "name": "pen",
+   "gain": -12
+  },
+  {
+   "t": 115.55,
+   "name": "whip",
+   "gain": -16
+  },
+  {
+   "t": 116.8,
+   "name": "boom",
+   "gain": -12
+  },
+  {
+   "t": 118.1,
+   "name": "beep",
+   "gain": -25
+  }
+ ]
+}
