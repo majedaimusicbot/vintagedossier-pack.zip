@@ -1,0 +1,515 @@
+{
+ "fps": 30,
+ "duration": 54.6,
+ "shots": [
+  22.75,
+  25.7,
+  28.45,
+  28.95,
+  30.65
+ ],
+ "jam": 36.05,
+ "fire": [
+  41.35,
+  41.5,
+  41.62,
+  41.75,
+  41.9
+ ],
+ "ev": {
+  "pho": {
+   "kind": "type",
+   "t": 0.15,
+   "text": "یک عکاس",
+   "cps": 14
+  },
+  "king": {
+   "kind": "type",
+   "t": 4.0,
+   "text": "شاه ایران",
+   "cps": 16
+  },
+  "five": {
+   "kind": "type",
+   "t": 6.6,
+   "text": "پنج گلوله",
+   "cps": 16
+  },
+  "near": {
+   "kind": "type",
+   "t": 7.9,
+   "text": "از چند قدمی",
+   "cps": 20
+  },
+  "how": {
+   "kind": "type",
+   "t": 9.3,
+   "text": "چطور زنده ماند؟",
+   "cps": 18
+  },
+  "day": {
+   "kind": "type",
+   "t": 11.1,
+   "text": "۱۵ بهمن",
+   "cps": 14
+  },
+  "y": {
+   "kind": "roll",
+   "t": 12.0,
+   "t2": 13.5,
+   "from": 0,
+   "to": 12,
+   "a": 1310,
+   "b": 1327
+  },
+  "greg": {
+   "kind": "type",
+   "t": 13.55,
+   "text": "۱۹۴۹ میلادی",
+   "cps": 30
+  },
+  "uni": {
+   "kind": "type",
+   "t": 15.2,
+   "text": "به‌سوی دانشگاه تهران",
+   "cps": 26
+  },
+  "name": {
+   "kind": "type",
+   "t": 17.0,
+   "text": "ناصر فخرآرایی",
+   "cps": 16
+  },
+  "press": {
+   "kind": "type",
+   "t": 18.5,
+   "text": "کارت خبرنگاری",
+   "cps": 22
+  },
+  "wait": {
+   "kind": "type",
+   "t": 20.9,
+   "text": "منتظر شاه",
+   "cps": 16
+  },
+  "cap": {
+   "kind": "type",
+   "t": 23.3,
+   "text": "کلاه",
+   "cps": 12
+  },
+  "face": {
+   "kind": "type",
+   "t": 25.05,
+   "text": "صورت",
+   "cps": 12
+  },
+  "sway": {
+   "kind": "type",
+   "t": 28.2,
+   "text": "چپ و راست",
+   "cps": 16
+  },
+  "sho": {
+   "kind": "type",
+   "t": 31.3,
+   "text": "شانه",
+   "cps": 12
+  },
+  "six": {
+   "kind": "type",
+   "t": 33.3,
+   "text": "گلولهٔ ششم",
+   "cps": 16
+  },
+  "alive": {
+   "kind": "type",
+   "t": 38.8,
+   "text": "زنده بگیریدش!",
+   "cps": 18
+  },
+  "dead": {
+   "kind": "type",
+   "t": 41.0,
+   "text": "همان‌جا کشته شد",
+   "cps": 24
+  },
+  "law": {
+   "kind": "type",
+   "t": 43.4,
+   "text": "حکومت نظامی",
+   "cps": 18
+  },
+  "tudeh": {
+   "kind": "type",
+   "t": 45.25,
+   "text": "حزب توده",
+   "cps": 16
+  },
+  "who": {
+   "kind": "type",
+   "t": 49.2,
+   "text": "چه کسی او را فرستاد؟",
+   "cps": 22
+  },
+  "unk": {
+   "kind": "type",
+   "t": 52.2,
+   "text": "هنوز روشن نیست",
+   "cps": 20
+  }
+ },
+ "sfx": [
+  {
+   "t": 0,
+   "name": "projector",
+   "gain": -29,
+   "loop": true
+  },
+  {
+   "t": 0.02,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 1.2,
+   "name": "flash",
+   "gain": -16
+  },
+  {
+   "t": 3.6,
+   "name": "whip",
+   "gain": -16
+  },
+  {
+   "t": 3.75,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 4.8,
+   "name": "whip",
+   "gain": -15
+  },
+  {
+   "t": 5.15,
+   "name": "boom",
+   "gain": -6
+  },
+  {
+   "t": 5.15,
+   "name": "burst",
+   "gain": -10
+  },
+  {
+   "t": 6.25,
+   "name": "whip",
+   "gain": -16
+  },
+  {
+   "t": 6.55,
+   "name": "pin",
+   "gain": -14
+  },
+  {
+   "t": 6.64,
+   "name": "pin",
+   "gain": -14
+  },
+  {
+   "t": 6.73,
+   "name": "pin",
+   "gain": -14
+  },
+  {
+   "t": 6.82,
+   "name": "pin",
+   "gain": -14
+  },
+  {
+   "t": 6.91,
+   "name": "pin",
+   "gain": -14
+  },
+  {
+   "t": 8.8,
+   "name": "whip",
+   "gain": -16
+  },
+  {
+   "t": 9.0,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 10.8,
+   "name": "whip",
+   "gain": -16
+  },
+  {
+   "t": 13.5,
+   "name": "stamp",
+   "gain": -13
+  },
+  {
+   "t": 13.75,
+   "name": "whip",
+   "gain": -16
+  },
+  {
+   "t": 13.9,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 14.5,
+   "name": "paper",
+   "gain": -15
+  },
+  {
+   "t": 16.6,
+   "name": "whip",
+   "gain": -16
+  },
+  {
+   "t": 16.8,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 18.3,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 19.9,
+   "name": "whip",
+   "gain": -16
+  },
+  {
+   "t": 20.4,
+   "name": "flash",
+   "gain": -18
+  },
+  {
+   "t": 21.0,
+   "name": "boom",
+   "gain": -15
+  },
+  {
+   "t": 22.1,
+   "name": "whip",
+   "gain": -16
+  },
+  {
+   "t": 22.75,
+   "name": "boom",
+   "gain": -8
+  },
+  {
+   "t": 22.75,
+   "name": "burst",
+   "gain": -11
+  },
+  {
+   "t": 25.7,
+   "name": "boom",
+   "gain": -8
+  },
+  {
+   "t": 25.7,
+   "name": "burst",
+   "gain": -11
+  },
+  {
+   "t": 28.45,
+   "name": "boom",
+   "gain": -8
+  },
+  {
+   "t": 28.45,
+   "name": "burst",
+   "gain": -11
+  },
+  {
+   "t": 28.95,
+   "name": "boom",
+   "gain": -8
+  },
+  {
+   "t": 28.95,
+   "name": "burst",
+   "gain": -11
+  },
+  {
+   "t": 30.65,
+   "name": "boom",
+   "gain": -8
+  },
+  {
+   "t": 30.65,
+   "name": "burst",
+   "gain": -11
+  },
+  {
+   "t": 23.05,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 23.3,
+   "name": "pen",
+   "gain": -14
+  },
+  {
+   "t": 25.1,
+   "name": "pen",
+   "gain": -14
+  },
+  {
+   "t": 26.6,
+   "name": "whip",
+   "gain": -16
+  },
+  {
+   "t": 31.0,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 31.3,
+   "name": "pen",
+   "gain": -14
+  },
+  {
+   "t": 32.2,
+   "name": "whip",
+   "gain": -16
+  },
+  {
+   "t": 32.45,
+   "name": "paper",
+   "gain": -15
+  },
+  {
+   "t": 34.5,
+   "name": "pin",
+   "gain": -9
+  },
+  {
+   "t": 36.05,
+   "name": "stamp",
+   "gain": -7
+  },
+  {
+   "t": 36.1,
+   "name": "pin",
+   "gain": -9
+  },
+  {
+   "t": 36.8,
+   "name": "whip",
+   "gain": -16
+  },
+  {
+   "t": 41.35,
+   "name": "burst",
+   "gain": -12
+  },
+  {
+   "t": 41.5,
+   "name": "burst",
+   "gain": -12
+  },
+  {
+   "t": 41.62,
+   "name": "burst",
+   "gain": -12
+  },
+  {
+   "t": 41.75,
+   "name": "burst",
+   "gain": -12
+  },
+  {
+   "t": 41.9,
+   "name": "burst",
+   "gain": -12
+  },
+  {
+   "t": 41.35,
+   "name": "boom",
+   "gain": -12
+  },
+  {
+   "t": 42.15,
+   "name": "whip",
+   "gain": -16
+  },
+  {
+   "t": 42.35,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 44.0,
+   "name": "stamp",
+   "gain": -8
+  },
+  {
+   "t": 44.9,
+   "name": "whip",
+   "gain": -16
+  },
+  {
+   "t": 45.1,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 46.25,
+   "name": "stamp",
+   "gain": -7
+  },
+  {
+   "t": 47.15,
+   "name": "whip",
+   "gain": -16
+  },
+  {
+   "t": 47.4,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 48.0,
+   "name": "string",
+   "gain": -16
+  },
+  {
+   "t": 48.4,
+   "name": "string",
+   "gain": -16
+  },
+  {
+   "t": 48.8,
+   "name": "string",
+   "gain": -16
+  },
+  {
+   "t": 50.9,
+   "name": "whip",
+   "gain": -16
+  },
+  {
+   "t": 51.1,
+   "name": "boom",
+   "gain": -15
+  },
+  {
+   "t": 51.9,
+   "name": "beep",
+   "gain": -26
+  }
+ ]
+}

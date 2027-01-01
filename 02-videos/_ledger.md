@@ -11,3 +11,5 @@ tobacco-harem | all | date rolls, prints, map, paper quote | drawn water pipe fa
 Topics already made: Tobacco boycott and the Shah's harem (1891)
 khazal | all | returning night yacht, portraits, map, paper | drawn yacht stormed, lanterns go out; promise crossed out; window bars over the portrait | prints drop, stamps | desk, 1880 Persia map | one desk, camera returns to the boat 3 times | mono
 Topics already made: Sheikh Khazal (1925)
+shah-1949 | all | press camera fires, cartridge counter, drawn staircase, marked portrait | sixth cartridge jams; one man in the photographers' row turns red | prints drop, stamps | desk, no map | one desk, fast pans | mono
+Topics already made: Shooting of Mohammad Reza Shah (1949)
