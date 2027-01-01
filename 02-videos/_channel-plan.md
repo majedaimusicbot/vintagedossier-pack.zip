@@ -1,5 +1,5 @@
 # Channel plan (@DidBanX) - resume here in a new chat
-Topic 1 chosen: see `tobacco-harem/STATUS.md`.
+Made: tobacco-harem. In progress: `reza-shah/STATUS.md`.
 
 ## Viewer's decisions
 - True historical stories, about 2 minutes each, with a strong hook at the start.
@@ -8,7 +8,7 @@ Topic 1 chosen: see `tobacco-harem/STATUS.md`.
 - Delivery: video; thumbnail showing the person plus curiosity text; title, description and tags, each in its own code block.
 
 ## Claude's proposals (not yet confirmed by the viewer)
-- Persian narration, vertical 9:16. The pack defaults to 16:9, Latin fonts and an English aligner, so these need adapting.
+- Persian narration. DECIDED by the viewer: 16:9 (1920x1080), not vertical. The pack defaults to 16:9, Latin fonts and an English aligner, so these need adapting.
 
 ## Proposed topics (facts not yet researched; verify in Stage 2)
 1. زنان حرمسرا به شاه «نه» گفتند؛ چرا قلیان‌ها را شکستند؟ (1891) - recommended
