@@ -123,7 +123,7 @@ export const Khazal: React.FC = () => { const { s } = useSec(); const end = inte
       <Win a={22.8} b={26.6}><MapSheet /></Win><Win a={57.9} b={61.7}><MapSheet /></Win><Win a={88.4} b={90.7}><MapSheet /></Win>
       <Win a={25.8} b={29.5}><Wealth /></Win><Win a={28.8} b={34.8}><Oil /></Win><Win a={34} b={39.2}><Refinery /></Win><Win a={38.4} b={42.6}><Honours /></Win><Win a={41.8} b={46}><Safe /></Win>
       <Win a={45.2} b={49.6}><Tehran /></Win><Win a={48.8} b={53.5}><Order /></Win><Win a={52.8} b={56.6}><Reza /></Win><Win a={55.9} b={58.9}><Revolt /></Win><Win a={60.9} b={66.5}><Waiting /></Win>
-      <Win a={65.7} b={73.1}><Meeting /></Win><Win a={72.3} b={76}><Spring x={2700} y={8400} e={E.spring} r={E.y25} /></Win><Win a={75.3} b={79}><Zahedi /></Win><Win a={81.7} b={84.9}><Secret /></Win><Win a={86.7} b={89.3}><Arrest /></Win>
+      <Win a={65.7} b={73.1}><Meeting /></Win><Win a={72.3} b={73.68}><L text="تا آن شب..." t={72.75} x={2700} y={8400} size={210} bare font={BIG} /></Win><Win a={72.3} b={76}><Spring x={2700} y={8400} e={E.spring} r={E.y25} /></Win><Win a={75.3} b={79}><Zahedi /></Win><Win a={81.7} b={84.9}><Secret /></Win><Win a={86.7} b={89.3}><Arrest /></Win>
       <Win a={90} b={95.2}><Shah /></Win><Win a={94.4} b={101.9}><House /></Win><Win a={101.1} b={104.7}><Spring x={5600} y={10400} e={E.spring2} r={E.y36} /></Win><Win a={103.9} b={111.4}><Death /></Win><Win a={110.6} b={116.2}><Promise_ /></Win>
     </Cam></Gate>
     <BurnFlash t={9.45} dur={0.3} /><BurnFlash t={72.7} dur={0.4} /><BurnFlash t={84.75} dur={0.3} />
