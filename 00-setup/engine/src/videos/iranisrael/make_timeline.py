@@ -29,6 +29,19 @@ SFX, EV, OUT, MISS, FL, SH = [], {}, [], [], [], []
 sfx = lambda n, t, g, **k: SFX.append(dict(name=n, t=round(max(0, t), 3), gain=g, **k))
 def key(name, t, cps, text): EV[f'{name}{len(EV)}'] = dict(kind='type', text=text, t=round(t, 3), cps=cps)
 CLIPS = json.load(open(PUB + '/clips.json')) if os.path.exists(PUB + '/clips.json') else {}
+# dim real footage/photos behind shots that are text only: beat anchor -> (media, small label)
+BG = {
+ 'در یک روز دوست رفت': ('armed79', 'تهران، بهمن ۱۳۵۷'), 'اما یک لحظه صبر': ('c:shah59', 'تهران، ۱۹۵۹'), 'چه شد که به اینجا': ('batyam', 'بت‌یام، ۲۰۲۵'), 'برای جواب باید': ('unga47', 'سازمان ملل، ۱۹۴۷'),
+ 'سال هزار و نهصد و چهل و هفت': ('c:jaffa33', 'بیت‌المقدس، ۱۹۳۳'), 'پس آیا دشمنی': ('kashpray', 'تهران، ۱۳۲۷'), 'چون دو سال بعد': ('c:teh44', 'تهران، دههٔ ۱۹۴۰'), 'و دولت آرام': ('c:teh44', 'تهران، دههٔ ۱۹۴۰'), 'و قدرت شاه بیشتر': ('c:shah59', 'تهران، ۱۹۵۹'),
+ 'ایران سال‌هاست اسرائیل': ('shah73', 'محمدرضا شاه'), 'یک جمله یک سفارت': ('c:nascrowd', 'مصر، ۱۹۵۶'), 'اما سؤال مهم‌تر': ('c:crowd', 'ایران، حدود ۱۹۶۰'), 'ایران هم نگرانی‌های': ('iraq58', 'بغداد، ۱۹۵۸'),
+ 'باورش سخت است': ('dimona', 'دیمونا، ۱۹۶۰'), 'نوزدهم مه': ('c:crowd', 'ایران، حدود ۱۹۶۰'), 'برای خیلی‌ها این فقط': ('c:crowd', 'ایران، حدود ۱۹۶۰'), 'ساواک هم آن‌ها': ('kh15', 'خرداد ۱۳۴۲'), 'این همان پانزده خرداد': ('kh15', 'خرداد ۱۳۴۲'), 'سال بعد دوباره': ('khom64', 'قم، ۱۹۶۴'),
+ 'اینجا ریشهٔ اول': ('khomturk', 'خمینی در تبعید'), 'دوستان شاه هم': ('massdemo', 'تظاهرات پیش از انقلاب'), 'کشوری که اجدادشان': ('c:perse', 'تخت جمشید، حدود ۱۹۶۰'), 'جامعه‌ای کوچک‌تر': ('c:fount', 'ایران، حدود ۱۹۶۰'), 'پس جواب سؤال ما': ('rev79', 'انقلاب ۱۳۵۷'), 'چون حالا می‌رسیم': ('f14', 'اف-۱۴‌های ایران'),
+ 'هواپیما بدون قطعه': ('f5iran', 'اف-۵ ایران'), 'چه کسی قطعهٔ': ('f14', 'اف-۱۴‌های ایران'), 'چرا حساب اسرائیل': ('saddam', 'صدام حسین'), 'بعضی هم در اسرائیل': ('begin82', 'مناخم بگین، نخست‌وزیر اسرائیل، ۱۹۸۲'), 'آن‌ها به گروه‌های': ('leb82', 'صور، لبنان، ۱۹۸۲'),
+ 'بیست و نه نفر': ('baemb', 'بوئنوس آیرس'), 'حالا برسیم به': ('hwytank', 'کویت، ۱۹۹۱'), 'سال هزار و نهصد و نود و یک': ('hwy', 'کویت، ۱۹۹۱'), 'و خود رابین را': ('rabinlast', 'تل‌آویو، ۴ نوامبر ۱۹۹۵'), 'واقعیت احتمالاً': ('natanz', 'نطنز، ۲۰۰۶'), 'برنامهٔ اتمی ایران را': ('shah73', 'محمدرضا شاه'),
+ 'ایران گفت برنامهٔ': ('natanz', 'نطنز، ۲۰۰۶'), 'اسرائیل گفت باور': ('dimona', 'دیمونا، ۱۹۶۰'), 'بر سر ترجمه‌اش': ('ahmad07', 'احمدی‌نژاد، ۲۰۰۷'), 'از اینجا جنگ در': ('tehran', 'تهران'), 'یک سلاح بدون': ('natanz', 'نطنز، ۲۰۰۶'), 'بعد در خیابان‌های': ('tehran', 'تهران'),
+ 'هنوز هم هیچ‌کدام': ('missdeath', 'موشک ایرانی، اصفهان، ۲۰۲۳'), 'اما دیوار ترس': ('missdeath', 'موشک ایرانی، اصفهان، ۲۰۲۳'), 'دهه‌ها این جنگ': ('tehran', 'تهران'), 'خیلی‌ها گفتند': ('t2025b', 'تهران، ۲۰۲۵'), 'قیمت سوخت در': ('hormuz', 'تنگهٔ هرمز'), 'یک گروه حقوق بشری': ('narmak', 'تهران، ژوئن ۲۰۲۵'),
+ 'برگردیم به سؤال': ('c:jaffa33', 'بیت‌المقدس، ۱۹۳۳'), 'اما تاریخ هیچ‌وقت': ('c:arab33', 'فلسطین، ۱۹۳۳'), 'هر کدام ترس': ('t2025a', 'تهران، ۲۰۲۵'), 'اما یک چیز را': ('c:shah59', 'تهران، ۱۹۵۹'), 'دیوارها همان': ('ashura78', 'تهران، ۱۳۵۷'), 'و شاید همین': ('c:perse', 'تخت جمشید، حدود ۱۹۶۰'),
+}
 x = y = 0; seq = [(1, 0), (0, 1), (1, 0), (0, -1)]
 COL = {'r': 1}
 for k, q in enumerate(BE):
@@ -69,6 +82,11 @@ for k, q in enumerate(BE):
         sfx('paper', p['t'] + 0.02, -17); sfx('pin', p['t'] + 0.3, -20)
         if 'clip' in p: sfx('projector', p['t'] + 0.3, -36)
     if P: o['items'] = P
+    elif nm in BG and not any(z in kw for z in ('dr', 'mp', 'pp')):
+        kk, cap = BG[nm]; c = CLIPS.get(kk[2:]) if kk.startswith('c:') else None
+        if c: o['bg'] = dict(clip=kk[2:], n=c['n'], cap=cap)
+        elif os.path.exists(f'{PUB}/{kk}.jpg'): w, h = Image.open(f'{PUB}/{kk}.jpg').size; o['bg'] = dict(src=kk + '.jpg', cap=cap, tall=h > w * 1.02)
+        else: MISS.append(kk)
     L = []
     if side:
         cx = -450 if P else 0; m = len(side); wid = 900 if P else 1650; gap = 200 if m <= 3 else 165
@@ -122,6 +140,7 @@ for k, q in enumerate(BE):
     if k: sfx('whip', A - 0.3, -25)
     if not any(z in o for z in ('items', 'lines', 'year', 'draw', 'paper', 'map')): prob.append('EMPTY ' + nm)
     OUT.append(o)
+[prob.append('BG? ' + k) for k in BG if k not in [q['name'] for q in BE]]
 for c in CH[1:] + [dict(t=CH[0]['t'])]: FL.append(round(c['t'] - 0.45, 3)); sfx('flash', c['t'] - 0.45, -18); sfx('boom', c['t'] - 0.3, -15)
 json.dump(dict(duration=DUR, beats=OUT, chapters=[dict(t=round(c['t'], 3), text=c['text']) for c in CH], flashes=FL, shakes=sorted(SH), ev=EV, sfx=SFX), open(H + '/timeline.json', 'w'), ensure_ascii=False)
 ln = [o['b'] - o['a'] for o in OUT]; print(len(OUT), 'beats, mean', round(sum(ln) / len(ln), 2), 's; over 13 s:', [(BE[i]['name'], round(v, 1)) for i, v in enumerate(ln) if v > 13], '; under 1.8 s:', [(BE[i]['name'], round(v, 1)) for i, v in enumerate(ln) if v < 1.8])

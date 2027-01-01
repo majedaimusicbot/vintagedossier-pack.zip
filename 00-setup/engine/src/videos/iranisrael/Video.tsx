@@ -1,6 +1,6 @@
 // 25-minute history "Iran and Israel: where did the enmity start". Every beat comes from timeline.json (written by make_timeline.py).
 import React from "react";
-import { AbsoluteFill, Easing, interpolate } from "remotion";
+import { AbsoluteFill, Easing, Img, interpolate, staticFile } from "remotion";
 import { ArrowHead, BurnFlash, clamp, CountryFocus, FireIcon, Gate, K, MapData, MissileIcon, BurstIcon, PlaneIcon, PulseMarker, ShipIcon, useSec } from "./kit2";
 import { BIG, Cam, FA, Film, L, P, Paper, RollFa, Rule, StampFa } from "../tobacco-harem/parts";
 import { DRAW } from "./Draw";
@@ -12,7 +12,7 @@ import world from "../../../public/iranisrael/world.json";
 
 const MAPS: Record<string, MapData> = { me: me as any, me60: me60 as any, mid: mid as any, world: world as any };
 type Item = { src?: string; clip?: string; n?: number; a: number; t: number; cap?: string; sub?: string; x: number; y: number; w: number; r: number; from: [number, number, number] };
-type Beat = { i: number; a: number; b: number; x: number; y: number; type: string; items?: Item[]; labels?: any[]; stamps?: any[]; lines?: any[]; draw?: string; t?: number[]; text?: string[]; map?: any; year?: any; side?: any[]; link?: number; paper?: any };
+type Beat = { i: number; a: number; b: number; x: number; y: number; type: string; items?: Item[]; labels?: any[]; stamps?: any[]; lines?: any[]; draw?: string; t?: number[]; text?: string[]; map?: any; year?: any; side?: any[]; link?: number; paper?: any; bg?: any };
 const B = TL.beats as unknown as Beat[];
 const PAD = 0.75;
 const PT = ["West Bank", "Gaza"];
@@ -41,7 +41,12 @@ const MapBeat: React.FC<{ m: any }> = ({ m }) => {
   </div>;
 };
 
+/** dim real footage or photo behind a text-only beat; the clip starts as the camera arrives */
+const Back: React.FC<{ q: Beat }> = ({ q }) => { const { s } = useSec(); const g = q.bg, k = Math.min(g.n ?? 1, 1 + Math.max(0, Math.floor((s - q.a + 0.3) * 15))), u = interpolate(s, [q.a, q.b], [0, 1], clamp); return <>
+  <div style={{ position: "absolute", left: -1180, top: -680, width: 2360, height: 1360, overflow: "hidden", maskImage: "radial-gradient(ellipse 50% 50% at 50% 50%, #000 62%, transparent 100%)", WebkitMaskImage: "radial-gradient(ellipse 50% 50% at 50% 50%, #000 62%, transparent 100%)" }}><Img src={staticFile(g.clip ? `iranisrael/f/${g.clip}/${String(k).padStart(4, "0")}.jpg` : `iranisrael/${g.src}`)} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: g.tall ? "50% 22%" : "50% 45%", transform: `scale(${1.02 + 0.06 * u})`, filter: "sepia(.35) brightness(.52) contrast(1.05)" }} /></div>
+  {g.cap ? <div style={{ position: "absolute", left: -850, top: 425, fontFamily: FA, fontWeight: 700, fontSize: 32, color: "#f1e9d6", opacity: 0.8, direction: "rtl", whiteSpace: "nowrap", textShadow: "0 2px 6px #000" }}>{g.cap}</div> : null}</>; };
 const BeatView: React.FC<{ q: Beat }> = ({ q }) => <div style={{ position: "absolute", left: q.x, top: q.y }}>
+  {q.bg ? <Back q={q} /> : null}
   {q.map ? <MapBeat m={q.map} /> : null}
   {q.draw ? <div style={{ position: "absolute", left: 0, top: 0 }}>{React.createElement(DRAW[q.draw], { t: q.t, text: q.text })}</div> : null}
   {q.paper ? <><Paper x={q.paper.x ?? 0} y={q.paper.y ?? 0} w={q.paper.w ?? 980} h={q.paper.h ?? 820} t0={q.paper.t}><div style={{ position: "absolute", inset: 50, direction: "rtl", textAlign: "center", fontFamily: FA, fontWeight: 900, color: "#2a2018" }}><div style={{ fontFamily: BIG, fontSize: 78, lineHeight: 1.3, borderBottom: "6px solid #2a2018", paddingBottom: 14, fontWeight: 400 }}>{q.paper.title}</div></div>{(q.paper.rows ?? []).map((r: any, i: number) => <Row key={i} {...r} i={i} n={q.paper.rows.length} h={q.paper.h ?? 820} />)}</Paper></> : null}
