@@ -3,6 +3,7 @@ Made: tobacco-harem, khazal, shah-1949 (16:9).
 
 ## Viewer's decisions
 - True historical stories, with a strong hook at the start. From the third story on: UNDER 1 MINUTE (about 110-125 spoken words, based on the viewer's pace of ~130 words/min). Videos 1-2 were 2 minutes and stay as they are.
+- Fourth story: 45 SECONDS (asked by the viewer; about 95-100 spoken words).
 - Claude finds freely licensed photos and footage itself and uses plenty of them.
 - The viewer records the voiceover and sends it.
 - Delivery: video; thumbnail showing the person plus curiosity text; title, description and tags, each in its own code block.
