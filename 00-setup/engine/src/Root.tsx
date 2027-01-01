@@ -5,5 +5,5 @@ import { TobaccoHarem } from "./videos/tobacco-harem/Video";
 // VIDEO-REGISTRY: Claude adds one <Composition> per video below (id = slug in PascalCase, duration from timeline.json).
 export const Root: React.FC = () => <>
   <Composition id="SelfTest" component={SelfTest} width={1920} height={1080} fps={30} durationInFrames={120} />
-  <Composition id="TobaccoHarem" component={TobaccoHarem} width={1080} height={1920} fps={30} durationInFrames={3624} />
+  <Composition id="TobaccoHarem" component={TobaccoHarem} width={1920} height={1080} fps={30} durationInFrames={3624} />
 </>;

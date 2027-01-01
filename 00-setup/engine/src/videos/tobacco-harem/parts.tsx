@@ -1,4 +1,4 @@
-// Persian, 9:16 building blocks on top of the Dossier kit.
+// Persian, 16:9 building blocks on top of the Dossier kit.
 import React from "react";
 import { AbsoluteFill, Img, interpolate, random, spring, staticFile } from "remotion";
 import "@fontsource/vazirmatn/700.css";
@@ -9,7 +9,7 @@ import { clamp, K, kf, Pin, useProg, useSec } from "../../styles/dossier/kit";
 
 export const FA = "'Vazirmatn', sans-serif", BIG = "'Lalezar', 'Vazirmatn', sans-serif";
 export const fa = (n: number) => n.toLocaleString("fa-IR", { useGrouping: n >= 10000 });
-const CX = 540, CY = 920; // optical centre sits above the Shorts UI
+const CX = 960, CY = 540;
 
 export const Cam: React.FC<{ keys: K[]; children: React.ReactNode }> = ({ keys, children }) => {
   const { s, fps } = useSec(); const d = 1 / fps;
@@ -21,7 +21,7 @@ export const Cam: React.FC<{ keys: K[]; children: React.ReactNode }> = ({ keys, 
 };
 /** mirrored tiles: seamless desk of any size, only tiles near the camera are mounted */
 const DeskTiles: React.FC<{ x: number; y: number; z: number }> = ({ x, y, z }) => {
-  const W = 2400, H = 1350, hw = 800 / z, hh = 1250 / z; const out: React.ReactNode[] = [];
+  const W = 2400, H = 1350, hw = 1060 / z, hh = 640 / z; const out: React.ReactNode[] = [];
   for (let i = Math.floor((x - hw) / W); i <= Math.floor((x + hw) / W); i++) for (let j = Math.floor((y - hh) / H); j <= Math.floor((y + hh) / H); j++)
     out.push(<Img key={`${i}_${j}`} src={staticFile("desk.jpg")} style={{ position: "absolute", left: i * W - 1, top: j * H - 1, width: W + 2, height: H + 2, transform: `scale(${i % 2 ? -1 : 1},${j % 2 ? -1 : 1})`, filter: "brightness(1.75)" }} />);
   return <>{out}</>;
@@ -31,9 +31,9 @@ export const Film: React.FC = () => {
   const { f } = useSec(); const fl = random(`fl${f}`) * 0.03;
   return <AbsoluteFill style={{ pointerEvents: "none" }}>
     <AbsoluteFill style={{ background: "radial-gradient(ellipse 78% 62% at 50% 46%, rgba(0,0,0,0) 45%, rgba(0,0,0,.6) 100%)" }} />
-    <Img src={staticFile(`grain${f % 4}.png`)} style={{ position: "absolute", left: 0, top: 0, width: 1080, height: 1920, objectFit: "cover", objectPosition: "0 0", mixBlendMode: "overlay", opacity: 0.2 }} />
+    <Img src={staticFile(`grain${f % 4}.png`)} style={{ position: "absolute", left: 0, top: 0, width: 1920, height: 1080, mixBlendMode: "overlay", opacity: 0.2 }} />
     <AbsoluteFill style={{ background: `rgba(255,236,200,${fl})` }} />
-    <svg width={1080} height={1920} style={{ position: "absolute" }}>{[0, 1, 2].map((i) => random(`d${f}${i}`) > 0.72 ? <circle key={i} cx={random(`x${f}${i}`) * 1080} cy={random(`y${f}${i}`) * 1920} r={1 + random(`r${f}${i}`) * 2.5} fill="rgba(235,225,200,.35)" /> : null)}</svg>
+    <svg width={1920} height={1080} style={{ position: "absolute" }}>{[0, 1, 2].map((i) => random(`d${f}${i}`) > 0.72 ? <circle key={i} cx={random(`x${f}${i}`) * 1920} cy={random(`y${f}${i}`) * 1080} r={1 + random(`r${f}${i}`) * 2.5} fill="rgba(235,225,200,.35)" /> : null)}</svg>
   </AbsoluteFill>;
 };
 
