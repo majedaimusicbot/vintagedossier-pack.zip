@@ -19,6 +19,8 @@ ENV-REPORT.md
 !99-exports/.keep
 # the channel owner's voice recordings stay out of this public repo
 02-videos/*/in/*.wav
+02-videos/*/in/*.mp3
+02-videos/*/in/*.m4a
 02-videos/*/vo/*.wav
 02-videos/*/vo/*.mp3
 00-setup/engine/public/*/mix.wav
