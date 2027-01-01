@@ -31,7 +31,7 @@ export const Film: React.FC = () => {
   const { f } = useSec(); const fl = random(`fl${f}`) * 0.03;
   return <AbsoluteFill style={{ pointerEvents: "none" }}>
     <AbsoluteFill style={{ background: "radial-gradient(ellipse 78% 62% at 50% 46%, rgba(0,0,0,0) 45%, rgba(0,0,0,.6) 100%)" }} />
-    <Img src={staticFile(`grain${f % 4}.png`)} style={{ position: "absolute", left: 0, top: 0, width: 3414, height: 1920, mixBlendMode: "overlay", opacity: 0.2 }} />
+    <Img src={staticFile(`grain${f % 4}.png`)} style={{ position: "absolute", left: 0, top: 0, width: 1080, height: 1920, objectFit: "cover", objectPosition: "0 0", mixBlendMode: "overlay", opacity: 0.2 }} />
     <AbsoluteFill style={{ background: `rgba(255,236,200,${fl})` }} />
     <svg width={1080} height={1920} style={{ position: "absolute" }}>{[0, 1, 2].map((i) => random(`d${f}${i}`) > 0.72 ? <circle key={i} cx={random(`x${f}${i}`) * 1080} cy={random(`y${f}${i}`) * 1920} r={1 + random(`r${f}${i}`) * 2.5} fill="rgba(235,225,200,.35)" /> : null)}</svg>
   </AbsoluteFill>;
