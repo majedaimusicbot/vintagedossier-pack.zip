@@ -39,7 +39,7 @@ BG = {
  'هواپیما بدون قطعه': ('f5iran', 'اف-۵ ایران'), 'چه کسی قطعهٔ': ('f14', 'اف-۱۴‌های ایران'), 'چرا حساب اسرائیل': ('saddam', 'صدام حسین'), 'بعضی هم در اسرائیل': ('begin82', 'مناخم بگین، نخست‌وزیر اسرائیل، ۱۹۸۲'), 'آن‌ها به گروه‌های': ('leb82', 'صور، لبنان، ۱۹۸۲'),
  'بیست و نه نفر': ('baemb', 'بوئنوس آیرس'), 'حالا برسیم به': ('hwytank', 'کویت، ۱۹۹۱'), 'سال هزار و نهصد و نود و یک': ('hwy', 'کویت، ۱۹۹۱'), 'و خود رابین را': ('rabinlast', 'تل‌آویو، ۴ نوامبر ۱۹۹۵'), 'واقعیت احتمالاً': ('natanz', 'نطنز، ۲۰۰۶'), 'برنامهٔ اتمی ایران را': ('shah73', 'محمدرضا شاه'),
  'ایران گفت برنامهٔ': ('natanz', 'نطنز، ۲۰۰۶'), 'اسرائیل گفت باور': ('dimona', 'دیمونا، ۱۹۶۰'), 'بر سر ترجمه‌اش': ('ahmad07', 'احمدی‌نژاد، ۲۰۰۷'), 'از اینجا جنگ در': ('tehran', 'تهران'), 'یک سلاح بدون': ('natanz', 'نطنز، ۲۰۰۶'), 'بعد در خیابان‌های': ('tehran', 'تهران'),
- 'هنوز هم هیچ‌کدام': ('missdeath', 'موشک ایرانی، اصفهان، ۲۰۲۳'), 'اما دیوار ترس': ('missdeath', 'موشک ایرانی، اصفهان، ۲۰۲۳'), 'دهه‌ها این جنگ': ('tehran', 'تهران'), 'خیلی‌ها گفتند': ('t2025b', 'تهران، ۲۰۲۵'), 'قیمت سوخت در': ('hormuz', 'تنگهٔ هرمز'), 'یک گروه حقوق بشری': ('narmak', 'تهران، ژوئن ۲۰۲۵'),
+ 'هنوز هم هیچ‌کدام': ('missdeath', 'موشک ایرانی، اصفهان، ۲۰۲۳'), 'اما دیوار ترس': ('missdeath', 'موشک ایرانی، اصفهان، ۲۰۲۳'), 'دهه‌ها این جنگ': ('tehran', 'تهران'), 'خیلی‌ها گفتند': ('t2025b', 'تهران، ۲۰۲۵'), 'قیمت سوخت در': ('hormuz', 'کنار تنگهٔ هرمز، عمان'), 'یک گروه حقوق بشری': ('minab', 'میناب، ۲۰۲۶'),
  'برگردیم به سؤال': ('c:jaffa33', 'بیت‌المقدس، ۱۹۳۳'), 'اما تاریخ هیچ‌وقت': ('c:arab33', 'فلسطین، ۱۹۳۳'), 'هر کدام ترس': ('t2025a', 'تهران، ۲۰۲۵'), 'اما یک چیز را': ('c:shah59', 'تهران، ۱۹۵۹'), 'دیوارها همان': ('ashura78', 'تهران، ۱۳۵۷'), 'و شاید همین': ('c:perse', 'تخت جمشید، حدود ۱۹۶۰'),
 }
 x = y = 0; seq = [(1, 0), (0, 1), (1, 0), (0, -1)]
@@ -117,7 +117,7 @@ for k, q in enumerate(BE):
         for i, v in enumerate(ts):
             if v > Bd: continue
             g = {'building': ['whip', 'string', 'carriage'], 'vote': ['paper', 'stamp', 'stamp', 'stamp'], 'trident': ['boom', 'stamp', 'stamp', 'stamp'], 'rocket': ['pen', 'pin'], 'cargo': ['carriage'] * 3, 'centrifuge': ['tick', 'burst'], 'archive': ['whip'], 'line': ['stamp'] * 5, 'duo': ['whip', 'whip'], 'jet': ['plane'], 'code': ['beep'], 'night': ['boom'], 'pitch': ['boom'] * 4}[d]
-            if i < len(g): sfx(g[i], v, -18 if g[i] != 'plane' else -22)
+            if i < len(g): sfx(g[i], v, -22 if g[i] in ('plane', 'burst') else -18)
         if d == 'code': [sfx('beep', ts[0] + j * 0.22, -24) for j in range(1, 7)]
         if d == 'night': [sfx('burst', ts[0] + 1 + j * 0.47, -21) for j in range(8)]
         if d == 'archive': [sfx('paper', ts[0] + j * 0.3, -19) for j in range(1, 8)]
@@ -136,7 +136,7 @@ for k, q in enumerate(BE):
         sh = json.load(open(f'{PUB}/{m["base"]}.json'))['shapes']; [prob.append(f'no shape {n} in {m["base"]}') for f in M['focus'] for n in f['names'] if n not in sh]
         o['map'] = M
     if 'stamp' in kw:
-        o['stamps'] = [dict(text=s[0], t=round(T(s[1]), 3), **s[2]) for s in kw['stamp']]; [sfx('stamp', s['t'], -11) for s in o['stamps']]; SH += [s['t'] for s in o['stamps'][:1]]
+        o['stamps'] = [dict(text=s[0], t=round(T(s[1]), 3), **s[2]) for s in kw['stamp']]; [sfx('stamp', s['t'], -14) for s in o['stamps']]; SH += [s['t'] for s in o['stamps'][:1]]
     if k: sfx('whip', A - 0.3, -25)
     if not any(z in o for z in ('items', 'lines', 'year', 'draw', 'paper', 'map')): prob.append('EMPTY ' + nm)
     OUT.append(o)

@@ -1,5 +1,5 @@
 # Channel plan (@DidBanX) - resume here in a new chat
-Made: tobacco-harem, khazal, shah-1949, mosaddegh-1953 (16:9).
+Made: tobacco-harem, khazal, shah-1949, mosaddegh-1953, iran-israel (25 min) (16:9).
 In progress: iran-israel (25 minutes, script done, waiting for voice).
 
 ## Viewer's decisions

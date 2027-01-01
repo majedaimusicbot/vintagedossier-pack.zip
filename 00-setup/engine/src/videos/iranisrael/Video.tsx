@@ -2,13 +2,35 @@
 import React from "react";
 import { AbsoluteFill, Easing, Img, interpolate, staticFile } from "remotion";
 import { ArrowHead, BurnFlash, clamp, CountryFocus, FireIcon, Gate, K, MapData, MissileIcon, BurstIcon, PlaneIcon, PulseMarker, ShipIcon, useSec } from "./kit2";
-import { BIG, Cam, FA, Film, L, P, Paper, RollFa, Rule, StampFa } from "../tobacco-harem/parts";
+import { BIG, FA, L, P, Paper, RollFa, Rule, StampFa } from "../tobacco-harem/parts";
+import { K as KF, kf } from "../../styles/dossier/kit";
 import { DRAW } from "./Draw";
 import TL from "./timeline.json";
 import me from "../../../public/iranisrael/me.json";
 import me60 from "../../../public/iranisrael/me60.json";
 import mid from "../../../public/iranisrael/mid.json";
 import world from "../../../public/iranisrael/world.json";
+
+const CX = 960, CY = 540;
+/** same camera as the shared kit; the desk is pre-brightened (a live CSS filter on every tile is slow) */
+const Cam: React.FC<{ keys: KF[]; children: React.ReactNode }> = ({ keys, children }) => {
+  const { s, fps } = useSec(); const d = 1 / fps;
+  const x = kf(keys, s, "x"), y = kf(keys, s, "y"), z = kf(keys, s, "z", 1), r = kf(keys, s, "r");
+  const v = Math.hypot((x - kf(keys, s - d, "x")) * z, (y - kf(keys, s - d, "y")) * z);
+  const blur = Math.min(4, v / 34);
+  return <AbsoluteFill style={{ overflow: "hidden" }}><div style={{ position: "absolute", left: 0, top: 0, transformOrigin: "0 0", transform: `translate(${CX}px,${CY}px) rotate(${r}deg) scale(${z}) translate(${-x}px,${-y}px)`, filter: blur > 0.4 ? `blur(${blur.toFixed(2)}px)` : undefined }}>
+    <DeskTiles x={x} y={y} z={z} />{children}</div></AbsoluteFill>;
+};
+/** mirrored tiles: seamless desk of any size, only tiles near the camera are mounted */
+const DeskTiles: React.FC<{ x: number; y: number; z: number }> = ({ x, y, z }) => {
+  const W = 2400, H = 1350, hw = 1060 / z, hh = 640 / z; const out: React.ReactNode[] = [];
+  for (let i = Math.floor((x - hw) / W); i <= Math.floor((x + hw) / W); i++) for (let j = Math.floor((y - hh) / H); j <= Math.floor((y + hh) / H); j++)
+    out.push(<Img key={`${i}_${j}`} src={staticFile("iranisrael/desk2.jpg")} style={{ position: "absolute", left: i * W - 1, top: j * H - 1, width: W + 2, height: H + 2, transform: `scale(${i % 2 ? -1 : 1},${j % 2 ? -1 : 1})` }} />);
+  return <>{out}</>;
+};
+
+/** vignette only; grain and flicker are added by ffmpeg after the render */
+const Film: React.FC = () => <AbsoluteFill style={{ background: "radial-gradient(ellipse 78% 62% at 50% 46%, rgba(0,0,0,0) 45%, rgba(0,0,0,.6) 100%)" }} />;
 
 const MAPS: Record<string, MapData> = { me: me as any, me60: me60 as any, mid: mid as any, world: world as any };
 type Item = { src?: string; clip?: string; n?: number; a: number; t: number; cap?: string; sub?: string; x: number; y: number; w: number; r: number; from: [number, number, number] };

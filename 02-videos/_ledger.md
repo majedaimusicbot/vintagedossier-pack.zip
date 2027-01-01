@@ -15,3 +15,5 @@ shah-1949 | all | press camera fires, cartridge counter, drawn staircase, marked
 Topics already made: Shooting of Mohammad Reza Shah (1949)
 mosaddegh-1953 | all | night gate, envelope, radio, flight map, page turn | the arrested colonel behind bars is named only at the end | prints drop, stamps | desk, 1938 map Rome-Tehran | one desk, returns to gate and cell | mono
 Topics already made: The firman night, Nassiri and Mosaddegh (1953)
+iran-israel | all | real photos and 1933-1987 film clips, maps, duo cards, papers, vote, centrifuges, pitch | the embassy building changes flag in the first minute and returns at the end | prints drop, stamps | desk, modern and 1960 maps | one plane, camera glides per shot | mono and colour
+Topics already made: Iran and Israel, from friends to enemies (1947-2026)

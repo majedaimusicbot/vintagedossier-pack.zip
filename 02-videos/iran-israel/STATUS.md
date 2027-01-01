@@ -1,3 +1,4 @@
 # STATUS: iran-israel
-Asked: 25 minutes, 16:9. Script written (14 parts); waiting for the viewer's voice, one file per part or one file.
-Next: voice -> images and film search -> build. Recheck (K) items in research.md and the current war status before rendering.
+Built: 16:9, 25:30. Engine: src/videos/iranisrael (composition IranIsrael, 215 shots from beats.py -> make_timeline.py -> timeline.json). Thumbnail, metadata, sources done.
+Rebuild: voice into in/vo.mp3 -> make_timeline.py -> tools/mix.py (then +3 dB with limiter) -> tools/render_long.sh. Voice, mix, film frames and MP4 are not in this public repo.
+War status is as of 1 Jan 2027: recheck before reusing.
