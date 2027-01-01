@@ -9,8 +9,8 @@ const V=page(1080,1920,`<img class=a src="${anis}" style="width:1900px;left:-395
 <svg class=a style="left:330px;top:890px" width=750 height=400 viewBox="0 0 1000 420">${sh}</svg>
 <div class=a style="left:0;right:0;top:1265px;text-align:center"><div class=t style="font-size:130px">قلیان شاه را شکست!</div><div class="t red" style="font-size:215px;display:inline-block;margin-top:24px;transform:rotate(-2deg);color:#ffe9a8">چرا نترسید؟</div></div>`);
 const H=page(1280,720,`<img class=a src="${anis}" style="width:1060px;left:-200px;top:-90px;filter:contrast(1.12) saturate(1.1) brightness(1.28)">
-<div class=a style="inset:0;background:linear-gradient(90deg,#0000 36%,#120b07e0 62%,#120b07)"></div>
+<div class=a style="inset:0;background:linear-gradient(90deg,#0000 36%,#120b07e0 56%,#120b07 66%)"></div>
 <div class=a style="left:1000px;top:24px;width:230px;height:270px;border:11px solid #eadfc8;transform:rotate(5deg);overflow:hidden;box-shadow:0 14px 40px #000c"><img src="${shah}" style="width:500px;position:absolute;left:-155px;top:-128px"></div>
 <svg class=a style="left:560px;top:110px" width=430 height=190 viewBox="0 0 1000 420">${sh}</svg>
 <div class=a style="left:545px;width:720px;top:330px;text-align:center"><div class=t style="font-size:86px">قلیان شاه را شکست!</div><div class="t red" style="font-size:132px;display:inline-block;margin-top:14px;transform:rotate(-2deg);color:#ffe9a8;padding:0 26px">چرا نترسید؟</div></div>`);
-(async()=>{const br=await chromium.launch();for(const [n,w,h,c] of [['thumb-9x16',1080,1920,V],['thumb-16x9',1280,720,H]]){const p=await br.newPage({viewport:{width:w,height:h}});await p.setContent(c);await p.evaluate(()=>document.fonts.ready);await p.screenshot({path:__dirname+'/'+n+'.jpg',type:'jpeg',quality:92});}await br.close()})();
+(async()=>{const br=await chromium.launch();for(const [n,w,h,c] of [['thumb-9x16',1080,1920,V],['thumb-16x9',1280,720,H]]){const p=await br.newPage({viewport:{width:w,height:h}});await p.setContent(c);await p.evaluate(()=>document.fonts.ready);await p.screenshot({path:(process.argv[2]||__dirname)+'/'+n+'.jpg',type:'jpeg',quality:92});}await br.close()})();
