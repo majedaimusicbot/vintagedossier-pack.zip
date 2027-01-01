@@ -40,7 +40,7 @@ export const Rounds: React.FC<{ shots: number[]; jam: number; t0?: number; k?: n
       {!fired ? <path d="M-32,-40 Q-30,-104 0,-116 Q30,-104 32,-40 Z" fill={bad ? RED : "#b06a3c"} /> : null}<rect x={-34} y={-42} width={68} height={140} fill={bad ? RED : fired ? "#5d4a26" : "#c99a3a"} /><rect x={-40} y={92} width={80} height={18} fill={bad ? "#7d1318" : "#a67c28"} />{fired ? <ellipse cx={0} cy={-42} rx={34} ry={10} fill="#0d0b0a" /> : null}</g>; })}</g>; };
 
 export const SW = 2240, SH = 1260;
-const Body: React.FC<{ cap?: "shah" | "army"; fill: string }> = ({ cap, fill }) => <g fill={fill} stroke={fill}>
+export const Body: React.FC<{ cap?: "shah" | "army"; fill: string }> = ({ cap, fill }) => <g fill={fill} stroke={fill}>
   <path d="M-58,-300 Q0,-330 58,-300 L50,-140 L-50,-140 Z" strokeWidth={10} strokeLinejoin="round" /><path d="M-26,-150 L-30,0" strokeWidth={40} strokeLinecap="round" /><path d="M26,-150 L30,0" strokeWidth={40} strokeLinecap="round" /><circle cy={-366} r={37} /><path d="M-12,-335 h24 v30 h-24 Z" />
   {cap ? <path d="M-50,-392 Q-58,-438 0,-440 Q58,-438 50,-392 Z M-44,-386 H44 L60,-372 L-52,-380 Z" strokeWidth={4} /> : <path d="M-38,-372 Q-38,-412 0,-412 Q38,-412 38,-372 L28,-386 L-26,-386 Z" />}</g>;
 

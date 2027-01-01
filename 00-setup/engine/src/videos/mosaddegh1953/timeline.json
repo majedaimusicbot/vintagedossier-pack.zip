@@ -1,0 +1,458 @@
+{
+ "fps": 30,
+ "duration": 45.0,
+ "ev": {
+  "mid": {
+   "kind": "type",
+   "t": 0.1,
+   "text": "نیمه‌شب",
+   "cps": 16
+  },
+  "far": {
+   "kind": "type",
+   "t": 2.0,
+   "text": "با فرمان شاه",
+   "cps": 18
+  },
+  "pm": {
+   "kind": "type",
+   "t": 3.5,
+   "text": "نخست‌وزیر",
+   "cps": 18
+  },
+  "off": {
+   "kind": "type",
+   "t": 4.7,
+   "text": "برکنار؟",
+   "cps": 18
+  },
+  "mor": {
+   "kind": "type",
+   "t": 7.95,
+   "text": "مرداد",
+   "cps": 14
+  },
+  "y": {
+   "kind": "roll",
+   "t": 8.4,
+   "t2": 9.75,
+   "from": 0,
+   "to": 12,
+   "a": 1310,
+   "b": 1332
+  },
+  "teh": {
+   "kind": "type",
+   "t": 9.8,
+   "text": "تهران",
+   "cps": 14
+  },
+  "fir": {
+   "kind": "type",
+   "t": 10.7,
+   "text": "فرمان شاه",
+   "cps": 18
+  },
+  "fired": {
+   "kind": "type",
+   "t": 12.8,
+   "text": "برکنار است",
+   "cps": 20
+  },
+  "night": {
+   "kind": "type",
+   "t": 16.4,
+   "text": "همان شب",
+   "cps": 18
+  },
+  "arr": {
+   "kind": "type",
+   "t": 17.1,
+   "text": "بازداشت شد",
+   "cps": 20
+  },
+  "morn": {
+   "kind": "type",
+   "t": 18.75,
+   "text": "صبح",
+   "cps": 12
+  },
+  "coup": {
+   "kind": "type",
+   "t": 20.3,
+   "text": "کودتا شکست خورد!",
+   "cps": 18
+  },
+  "bag": {
+   "kind": "type",
+   "t": 23.3,
+   "text": "بغداد",
+   "cps": 14
+  },
+  "rom": {
+   "kind": "type",
+   "t": 25.1,
+   "text": "رم",
+   "cps": 10
+  },
+  "over": {
+   "kind": "type",
+   "t": 26.6,
+   "text": "همه‌چیز تمام شد؟",
+   "cps": 18
+  },
+  "three": {
+   "kind": "type",
+   "t": 28.45,
+   "text": "سه روز بعد",
+   "cps": 16
+  },
+  "turn": {
+   "kind": "type",
+   "t": 29.5,
+   "text": "ورق برگشت!",
+   "cps": 18
+  },
+  "d28": {
+   "kind": "type",
+   "t": 30.65,
+   "text": "۲۸ مرداد",
+   "cps": 16
+  },
+  "us": {
+   "kind": "type",
+   "t": 32.4,
+   "text": "آمریکا",
+   "cps": 16
+  },
+  "uk": {
+   "kind": "type",
+   "t": 33.0,
+   "text": "بریتانیا",
+   "cps": 16
+  },
+  "fall": {
+   "kind": "type",
+   "t": 34.4,
+   "text": "سقوط دولت مصدق",
+   "cps": 22
+  },
+  "back": {
+   "kind": "type",
+   "t": 36.0,
+   "text": "شاه برگشت",
+   "cps": 16
+  },
+  "who": {
+   "kind": "type",
+   "t": 37.4,
+   "text": "آن سرهنگ؟",
+   "cps": 16
+  },
+  "name": {
+   "kind": "type",
+   "t": 39.25,
+   "text": "نعمت‌الله نصیری",
+   "cps": 16
+  },
+  "later": {
+   "kind": "type",
+   "t": 41.5,
+   "text": "سال‌ها بعد",
+   "cps": 18
+  }
+ },
+ "sfx": [
+  {
+   "t": 0,
+   "name": "projector",
+   "gain": -29,
+   "loop": true
+  },
+  {
+   "t": 0.02,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 0.35,
+   "name": "tick",
+   "gain": -22
+  },
+  {
+   "t": 0.7,
+   "name": "tick",
+   "gain": -22
+  },
+  {
+   "t": 1.05,
+   "name": "tick",
+   "gain": -22
+  },
+  {
+   "t": 1.4,
+   "name": "tick",
+   "gain": -22
+  },
+  {
+   "t": 1.75,
+   "name": "tick",
+   "gain": -22
+  },
+  {
+   "t": 2.1,
+   "name": "tick",
+   "gain": -22
+  },
+  {
+   "t": 2.45,
+   "name": "tick",
+   "gain": -22
+  },
+  {
+   "t": 2.8,
+   "name": "tick",
+   "gain": -22
+  },
+  {
+   "t": 3.1,
+   "name": "whip",
+   "gain": -16
+  },
+  {
+   "t": 3.35,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 5.55,
+   "name": "whip",
+   "gain": -16
+  },
+  {
+   "t": 6.6,
+   "name": "carriage",
+   "gain": -16
+  },
+  {
+   "t": 6.95,
+   "name": "boom",
+   "gain": -9
+  },
+  {
+   "t": 7.2,
+   "name": "stamp",
+   "gain": -7
+  },
+  {
+   "t": 7.6,
+   "name": "whip",
+   "gain": -16
+  },
+  {
+   "t": 9.75,
+   "name": "stamp",
+   "gain": -13
+  },
+  {
+   "t": 9.9,
+   "name": "paper",
+   "gain": -15
+  },
+  {
+   "t": 10.35,
+   "name": "whip",
+   "gain": -16
+  },
+  {
+   "t": 10.55,
+   "name": "paper",
+   "gain": -13
+  },
+  {
+   "t": 13.5,
+   "name": "whip",
+   "gain": -16
+  },
+  {
+   "t": 13.65,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 14.85,
+   "name": "stamp",
+   "gain": -7
+  },
+  {
+   "t": 15.4,
+   "name": "whip",
+   "gain": -16
+  },
+  {
+   "t": 15.6,
+   "name": "paper",
+   "gain": -15
+  },
+  {
+   "t": 17.1,
+   "name": "boom",
+   "gain": -9
+  },
+  {
+   "t": 17.15,
+   "name": "pin",
+   "gain": -9
+  },
+  {
+   "t": 18.35,
+   "name": "whip",
+   "gain": -16
+  },
+  {
+   "t": 18.9,
+   "name": "beep",
+   "gain": -24
+  },
+  {
+   "t": 20.9,
+   "name": "boom",
+   "gain": -15
+  },
+  {
+   "t": 21.75,
+   "name": "whip",
+   "gain": -16
+  },
+  {
+   "t": 22.3,
+   "name": "plane",
+   "gain": -17
+  },
+  {
+   "t": 23.3,
+   "name": "pin",
+   "gain": -13
+  },
+  {
+   "t": 25.1,
+   "name": "pin",
+   "gain": -13
+  },
+  {
+   "t": 25.6,
+   "name": "whip",
+   "gain": -16
+  },
+  {
+   "t": 25.8,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 28.0,
+   "name": "whip",
+   "gain": -16
+  },
+  {
+   "t": 28.5,
+   "name": "boom",
+   "gain": -15
+  },
+  {
+   "t": 29.5,
+   "name": "paper",
+   "gain": -10
+  },
+  {
+   "t": 29.55,
+   "name": "whip",
+   "gain": -14
+  },
+  {
+   "t": 30.3,
+   "name": "whip",
+   "gain": -16
+  },
+  {
+   "t": 30.5,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 30.7,
+   "name": "tank",
+   "gain": -18
+  },
+  {
+   "t": 32.4,
+   "name": "string",
+   "gain": -16
+  },
+  {
+   "t": 33.0,
+   "name": "string",
+   "gain": -16
+  },
+  {
+   "t": 33.55,
+   "name": "whip",
+   "gain": -16
+  },
+  {
+   "t": 33.75,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 34.9,
+   "name": "boom",
+   "gain": -11
+  },
+  {
+   "t": 35.6,
+   "name": "whip",
+   "gain": -16
+  },
+  {
+   "t": 35.8,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 36.95,
+   "name": "whip",
+   "gain": -16
+  },
+  {
+   "t": 37.2,
+   "name": "paper",
+   "gain": -15
+  },
+  {
+   "t": 38.85,
+   "name": "whip",
+   "gain": -16
+  },
+  {
+   "t": 39.05,
+   "name": "paper",
+   "gain": -13
+  },
+  {
+   "t": 39.25,
+   "name": "boom",
+   "gain": -12
+  },
+  {
+   "t": 42.7,
+   "name": "stamp",
+   "gain": -6
+  },
+  {
+   "t": 42.75,
+   "name": "boom",
+   "gain": -9
+  }
+ ]
+}

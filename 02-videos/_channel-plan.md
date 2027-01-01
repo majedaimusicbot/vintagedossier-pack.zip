@@ -1,5 +1,5 @@
 # Channel plan (@DidBanX) - resume here in a new chat
-Made: tobacco-harem, khazal, shah-1949 (16:9).
+Made: tobacco-harem, khazal, shah-1949, mosaddegh-1953 (16:9).
 
 ## Viewer's decisions
 - True historical stories, with a strong hook at the start. From the third story on: UNDER 1 MINUTE (about 110-125 spoken words, based on the viewer's pace of ~130 words/min). Videos 1-2 were 2 minutes and stay as they are.
