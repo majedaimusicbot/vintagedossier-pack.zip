@@ -37,7 +37,7 @@ const Card: React.FC = () => A.card ? <P src="card.jpg" a={A.card} w={860} keys=
 
 const Night: React.FC = () => <>
   <P clip="gate" n={105} a={FILM} w={A.hospital ? 860 : 1100} keys={still(A.hospital ? 4740 : 5200, 4400, -1.5)} t0={42.35} from={[-380, 0, -9]} dim={0.18}><Lb e={E.law} x={A.hospital ? 470 : 590} y={40} size={110} red font={BIG} /></P>
-  {A.hospital ? <P src="hospital.jpg" a={A.hospital} w={880} keys={still(5680, 4430, 2)} t0={42.6} from={[420, 0, 9]}><L text="شاه پس از ترور، ۱۹۴۹" t={42.9} x={480} y={680} size={54} cps={40} /></P> : null}</>;
+  {A.hospital ? <P src="hospital.jpg" a={A.hospital} w={820} keys={still(5650, 4430, 2)} t0={42.6} from={[420, 0, 9]}><L text="شاه پس از ترور، ۱۹۴۹" t={42.9} x={425} y={640} size={54} cps={40} /></P> : null}</>;
 const Who: React.FC = () => { const q: [string, number, number, number][] = [["حزب توده؟", 9020, 4170, 48.0], ["گروه مذهبی؟", 10290, 4170, 48.4], ["خود دربار؟", 9040, 4640, 48.8]]; return <>
   <Win a={0} b={51.1}><Svg>{q.map(([, x, y, t]) => <StringLine key={t} a={[9700, 4250]} b={[x, y]} t={t} dur={0.35} sag={40} />)}</Svg></Win>
   {A.fakhr ? <P src="fakhr.jpg" a={A.fakhr} w={500} keys={still(9700, 4330, 1)} t0={47.4}>{null}</P> : <Paper x={9700} y={4330} w={540} h={690} t0={47.4} r={1}><svg width={540} height={690} style={{ position: "absolute" }}><g transform="translate(270,350) scale(.9)"><Unknown /></g></svg></Paper>}
@@ -50,7 +50,7 @@ export const Shah1949: React.FC = () => { const { s } = useSec(); const end = in
       <Win a={-1} b={6.8}><Svg><g transform="translate(0,90) scale(1.02)"><PressCam out={interpolate(s, [4.85, 5.1], [0, 1], clamp)} shot={5.15} /></g></Svg><Win a={0} b={4.2}><Lb e={E.pho} x={-610} y={-60} size={150} bare font={BIG} /></Win></Win>
       <Win a={3.5} b={5.3}><Shah x={2560} y={0} t0={3.7} /><L text="عکس: ۱۹۵۸" t={3.95} x={2560} y={385} size={34} cps={60} /><Lb e={E.king} x={1700} y={0} size={190} bare font={BIG} /></Win>
       <Win a={6.2} b={9.3}><Svg><g transform="translate(4080,-215)"><Rounds shots={[1e9, 1e9, 1e9, 1e9, 1e9]} jam={1e9} t0={6.55} k={1.35} /></g></Svg><Lb e={E.five} x={4400} y={140} size={220} red font={BIG} /><Lb e={E.near} x={4400} y={390} size={110} bare font={BIG} /></Win>
-      <Win a={8.7} b={11.3}><P src="shah62.jpg" a={A.shah62} w={580} keys={still(7020, 0, 2)} t0={9.0} from={[380, 0, 9]}><L text="عکس: ۱۹۶۲" t={9.3} x={130} y={800} size={34} cps={60} /></P><Lb e={E.how} x={6190} y={0} size={140} red font={BIG} /></Win>
+      <Win a={8.7} b={11.3}><P src="hospital.jpg" a={A.hospital} w={780} keys={still(7070, 0, 2)} t0={9.0} from={[380, 0, 9]}><L text="عکس واقعی، ۱۹۴۹" t={9.3} x={400} y={610} size={50} cps={40} /></P><Lb e={E.how} x={6190} y={0} size={140} red font={BIG} /></Win>
       <Win a={10.7} b={14.3}><Lb e={E.day} x={8800} y={-310} size={190} bare font={BIG} /><RollFa from={E.y.a} to={E.y.b} t={E.y.t} t2={E.y.t2} x={8800} y={10} size={470} /><Rule x={8800} y={270} w={640} t={13.1} /><Lb e={E.greg} x={8800} y={370} size={76} red /></Win>
       <Win a={13.6} b={17.1}><P clip="avenue" n={90} a={FILM} w={980} keys={still(10570, 0, -1.5)} t0={13.9} from={[-380, 0, -9]}><Lb e={E.uni} x={530} y={720} size={110} red font={BIG} /></P><P src="shah43.jpg" a={A.shah43} w={600} keys={still(11560, 10, 2)} t0={14.5} from={[420, 0, 9]}><L text="محمدرضا شاه، ۱۹۴۳" t={14.7} x={325} y={790} size={54} cps={40} /></P></Win>
       <Win a={16.4} b={20.5}><Face /><Card /><Lb e={E.name} x={470} y={1960} size={170} bare font={BIG} /></Win>
