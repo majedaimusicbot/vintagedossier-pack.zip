@@ -385,6 +385,21 @@
    "gain": -18
   },
   {
+   "t": 31.75,
+   "name": "whip",
+   "gain": -16
+  },
+  {
+   "t": 31.95,
+   "name": "paper",
+   "gain": -14
+  },
+  {
+   "t": 34.45,
+   "name": "paper",
+   "gain": -16
+  },
+  {
    "t": 32.4,
    "name": "string",
    "gain": -16

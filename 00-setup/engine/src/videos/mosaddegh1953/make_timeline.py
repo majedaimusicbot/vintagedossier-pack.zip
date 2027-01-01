@@ -15,6 +15,6 @@ x(0,'projector',-29,loop=True); x(0.02,'paper',-17); [x(.35+i*.35,'tick',-22) fo
 x(7.6,'whip',-16); x(9.75,'stamp',-13); x(9.9,'paper',-15); x(10.35,'whip',-16); x(10.55,'paper',-13); x(13.5,'whip',-16); x(13.65,'paper',-14); x(14.85,'stamp',-7)
 x(15.4,'whip',-16); x(15.6,'paper',-15); x(17.1,'boom',-9); x(17.15,'pin',-9); x(18.35,'whip',-16); x(18.9,'beep',-24); x(20.9,'boom',-15)
 x(21.75,'whip',-16); x(22.3,'plane',-17); x(23.3,'pin',-13); x(25.1,'pin',-13); x(25.6,'whip',-16); x(25.8,'paper',-14); x(28.0,'whip',-16); x(28.5,'boom',-15); x(29.5,'paper',-10); x(29.55,'whip',-14)
-x(30.3,'whip',-16); x(30.5,'paper',-14); x(30.7,'tank',-18); x(32.4,'string',-16); x(33.0,'string',-16); x(33.55,'whip',-16); x(33.75,'paper',-14); x(34.9,'boom',-11); x(35.6,'whip',-16); x(35.8,'paper',-14)
+x(30.3,'whip',-16); x(30.5,'paper',-14); x(30.7,'tank',-18); x(31.75,'whip',-16); x(31.95,'paper',-14); x(34.45,'paper',-16); x(32.4,'string',-16); x(33.0,'string',-16); x(33.55,'whip',-16); x(33.75,'paper',-14); x(34.9,'boom',-11); x(35.6,'whip',-16); x(35.8,'paper',-14)
 x(36.95,'whip',-16); x(37.2,'paper',-15); x(38.85,'whip',-16); x(39.05,'paper',-13); x(39.25,'boom',-12); x(42.7,'stamp',-6); x(42.75,'boom',-9)
 json.dump(dict(fps=30,duration=45.0,ev=ev,sfx=sfx),open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'timeline.json'),'w'),ensure_ascii=False,indent=1)
